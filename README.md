@@ -116,24 +116,24 @@ const bernt = {
 
 ## 👷 Currently Working On
 
-- [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) - Workshop management platform built for automotive service businesses (today)
+- [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) - Workshop management platform built for automotive service businesses (1 day ago)
 - [sinamics/ztnet](https://github.com/sinamics/ztnet) - ZTNET - ZeroTier Web UI for Private Controllers with Multiuser and Organization Support. (1 day ago)
-- [uavmatrix/uavcast-pro-docs](https://github.com/uavmatrix/uavcast-pro-docs) -  (5 days ago)
+- [uavmatrix/uavcast-pro-docs](https://github.com/uavmatrix/uavcast-pro-docs) -  (1 day ago)
 - [Torqvoice/.github](https://github.com/Torqvoice/.github) -  (8 months ago)
 - [ArduPilot/ardupilot_wiki](https://github.com/ArduPilot/ardupilot_wiki) - Repository for ArduPilot wiki issues and wiki-specific website infrastructure. (10 months ago)
 
 ## 🔨 Recent Pull Requests
 
-- [Keep the install offer clear of the bottom navigation](https://github.com/Torqvoice/torqvoice/pull/694) on [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) (today)
-- [SEO quick wins: trailing slashes, redirects, noindex old versions, metadata](https://github.com/uavmatrix/uavcast-pro-docs/pull/8) on [uavmatrix/uavcast-pro-docs](https://github.com/uavmatrix/uavcast-pro-docs) (today)
-- [Show free workshops their plan and an Upgrade link in the sidebar](https://github.com/Torqvoice/torqvoice/pull/693) on [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) (1 day ago)
-- [Release follow-up fixes](https://github.com/sinamics/ztnet/pull/1089) on [sinamics/ztnet](https://github.com/sinamics/ztnet) (2 days ago)
-- [Add AGENTS.md with contributor guidance](https://github.com/sinamics/ztnet/pull/1088) on [sinamics/ztnet](https://github.com/sinamics/ztnet) (2 days ago)
-- [Point contributors to main in CONTRIBUTING.md](https://github.com/sinamics/ztnet/pull/1087) on [sinamics/ztnet](https://github.com/sinamics/ztnet) (2 days ago)
-- [Count rate limits per client instead of one shared bucket](https://github.com/sinamics/ztnet/pull/1085) on [sinamics/ztnet](https://github.com/sinamics/ztnet) (2 days ago)
-- [Deliver organization chat messages to organization members only](https://github.com/sinamics/ztnet/pull/1084) on [sinamics/ztnet](https://github.com/sinamics/ztnet) (2 days ago)
-- [Invalidate organization invitations when they are deleted or used](https://github.com/sinamics/ztnet/pull/1083) on [sinamics/ztnet](https://github.com/sinamics/ztnet) (2 days ago)
-- [Scope member annotations to the network they belong to](https://github.com/sinamics/ztnet/pull/1082) on [sinamics/ztnet](https://github.com/sinamics/ztnet) (2 days ago)
+- [Show Paid in full instead of Record payment when nothing is due](https://github.com/Torqvoice/torqvoice/pull/696) on [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) (1 day ago)
+- [Print or export the Billing list as a report](https://github.com/Torqvoice/torqvoice/pull/695) on [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) (1 day ago)
+- [Page menu: Open in ChatGPT/Claude, Markdown copies, llms.txt](https://github.com/uavmatrix/uavcast-pro-docs/pull/22) on [uavmatrix/uavcast-pro-docs](https://github.com/uavmatrix/uavcast-pro-docs) (1 day ago)
+- [Remove the old docs/ site after the v2 cutover](https://github.com/uavmatrix/uavcast-pro-docs/pull/21) on [uavmatrix/uavcast-pro-docs](https://github.com/uavmatrix/uavcast-pro-docs) (1 day ago)
+- [Docs v2: rebuilt English docs site (Docusaurus 3)](https://github.com/uavmatrix/uavcast-pro-docs/pull/9) on [uavmatrix/uavcast-pro-docs](https://github.com/uavmatrix/uavcast-pro-docs) (1 day ago)
+- [Keep the install offer clear of the bottom navigation](https://github.com/Torqvoice/torqvoice/pull/694) on [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) (1 day ago)
+- [SEO quick wins: trailing slashes, redirects, noindex old versions, metadata](https://github.com/uavmatrix/uavcast-pro-docs/pull/8) on [uavmatrix/uavcast-pro-docs](https://github.com/uavmatrix/uavcast-pro-docs) (1 day ago)
+- [Show free workshops their plan and an Upgrade link in the sidebar](https://github.com/Torqvoice/torqvoice/pull/693) on [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) (2 days ago)
+- [Release follow-up fixes](https://github.com/sinamics/ztnet/pull/1089) on [sinamics/ztnet](https://github.com/sinamics/ztnet) (3 days ago)
+- [Add AGENTS.md with contributor guidance](https://github.com/sinamics/ztnet/pull/1088) on [sinamics/ztnet](https://github.com/sinamics/ztnet) (3 days ago)
 
 <details>
 <summary>📊 More Stats & Activity</summary>
