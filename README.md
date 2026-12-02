@@ -116,24 +116,24 @@ const bernt = {
 
 ## 👷 Currently Working On
 
-- [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) - Workshop management platform built for automotive service businesses (3 days ago)
-- [sinamics/ztnet](https://github.com/sinamics/ztnet) - ZTNET - ZeroTier Web UI for Private Controllers with Multiuser and Organization Support. (3 days ago)
-- [uavmatrix/uavcast-pro-docs](https://github.com/uavmatrix/uavcast-pro-docs) -  (3 days ago)
+- [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) - Workshop management platform built for automotive service businesses (today)
+- [sinamics/ztnet](https://github.com/sinamics/ztnet) - ZTNET - ZeroTier Web UI for Private Controllers with Multiuser and Organization Support. (4 days ago)
+- [uavmatrix/uavcast-pro-docs](https://github.com/uavmatrix/uavcast-pro-docs) -  (4 days ago)
 - [Torqvoice/.github](https://github.com/Torqvoice/.github) -  (8 months ago)
 - [ArduPilot/ardupilot_wiki](https://github.com/ArduPilot/ardupilot_wiki) - Repository for ArduPilot wiki issues and wiki-specific website infrastructure. (10 months ago)
 
 ## 🔨 Recent Pull Requests
 
-- [Show Paid in full instead of Record payment when nothing is due](https://github.com/Torqvoice/torqvoice/pull/696) on [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) (3 days ago)
-- [Print or export the Billing list as a report](https://github.com/Torqvoice/torqvoice/pull/695) on [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) (3 days ago)
-- [Page menu: Open in ChatGPT/Claude, Markdown copies, llms.txt](https://github.com/uavmatrix/uavcast-pro-docs/pull/22) on [uavmatrix/uavcast-pro-docs](https://github.com/uavmatrix/uavcast-pro-docs) (3 days ago)
-- [Remove the old docs/ site after the v2 cutover](https://github.com/uavmatrix/uavcast-pro-docs/pull/21) on [uavmatrix/uavcast-pro-docs](https://github.com/uavmatrix/uavcast-pro-docs) (3 days ago)
-- [Docs v2: rebuilt English docs site (Docusaurus 3)](https://github.com/uavmatrix/uavcast-pro-docs/pull/9) on [uavmatrix/uavcast-pro-docs](https://github.com/uavmatrix/uavcast-pro-docs) (3 days ago)
-- [Keep the install offer clear of the bottom navigation](https://github.com/Torqvoice/torqvoice/pull/694) on [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) (3 days ago)
-- [SEO quick wins: trailing slashes, redirects, noindex old versions, metadata](https://github.com/uavmatrix/uavcast-pro-docs/pull/8) on [uavmatrix/uavcast-pro-docs](https://github.com/uavmatrix/uavcast-pro-docs) (3 days ago)
-- [Show free workshops their plan and an Upgrade link in the sidebar](https://github.com/Torqvoice/torqvoice/pull/693) on [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) (4 days ago)
-- [Release follow-up fixes](https://github.com/sinamics/ztnet/pull/1089) on [sinamics/ztnet](https://github.com/sinamics/ztnet) (5 days ago)
-- [Add AGENTS.md with contributor guidance](https://github.com/sinamics/ztnet/pull/1088) on [sinamics/ztnet](https://github.com/sinamics/ztnet) (5 days ago)
+- [Bump ws to 8.23.1 and cross-spawn to 7.1.2](https://github.com/Torqvoice/torqvoice/pull/706) on [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) (today)
+- [Add a Tripletex accounting connector](https://github.com/Torqvoice/torqvoice/pull/705) on [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) (today)
+- [Send invoices and credit notes as EHF e-invoices over Peppol](https://github.com/Torqvoice/torqvoice/pull/704) on [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) (today)
+- [Include AI in the Enterprise plan on the cloud](https://github.com/Torqvoice/torqvoice/pull/701) on [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) (1 day ago)
+- [Quote a vehicle without saving it to the vehicle list](https://github.com/Torqvoice/torqvoice/pull/700) on [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) (1 day ago)
+- [Go back to the document in the app from the designer](https://github.com/Torqvoice/torqvoice/pull/699) on [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) (1 day ago)
+- [Fix a dashboard crash when jobs come and go, and a false setup error](https://github.com/Torqvoice/torqvoice/pull/698) on [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) (1 day ago)
+- [Open a shared invoice, quote or inspection in the designer](https://github.com/Torqvoice/torqvoice/pull/697) on [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) (1 day ago)
+- [Show Paid in full instead of Record payment when nothing is due](https://github.com/Torqvoice/torqvoice/pull/696) on [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) (4 days ago)
+- [Print or export the Billing list as a report](https://github.com/Torqvoice/torqvoice/pull/695) on [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) (4 days ago)
 
 <details>
 <summary>📊 More Stats & Activity</summary>
