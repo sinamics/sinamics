@@ -116,24 +116,24 @@ const bernt = {
 
 ## 👷 Currently Working On
 
-- [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) - Workshop management platform built for automotive service businesses (today)
-- [sinamics/ztnet](https://github.com/sinamics/ztnet) - ZTNET - ZeroTier Web UI for Private Controllers with Multiuser and Organization Support. (4 days ago)
-- [uavmatrix/uavcast-pro-docs](https://github.com/uavmatrix/uavcast-pro-docs) -  (4 days ago)
+- [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) - Workshop management platform built for automotive service businesses (1 day ago)
+- [sinamics/ztnet](https://github.com/sinamics/ztnet) - ZTNET - ZeroTier Web UI for Private Controllers with Multiuser and Organization Support. (6 days ago)
+- [uavmatrix/uavcast-pro-docs](https://github.com/uavmatrix/uavcast-pro-docs) -  (6 days ago)
 - [Torqvoice/.github](https://github.com/Torqvoice/.github) -  (8 months ago)
 - [ArduPilot/ardupilot_wiki](https://github.com/ArduPilot/ardupilot_wiki) - Repository for ArduPilot wiki issues and wiki-specific website infrastructure. (10 months ago)
 
 ## 🔨 Recent Pull Requests
 
-- [Bump ws to 8.23.1 and cross-spawn to 7.1.2](https://github.com/Torqvoice/torqvoice/pull/706) on [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) (today)
-- [Add a Tripletex accounting connector](https://github.com/Torqvoice/torqvoice/pull/705) on [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) (today)
-- [Send invoices and credit notes as EHF e-invoices over Peppol](https://github.com/Torqvoice/torqvoice/pull/704) on [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) (today)
-- [Include AI in the Enterprise plan on the cloud](https://github.com/Torqvoice/torqvoice/pull/701) on [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) (1 day ago)
-- [Quote a vehicle without saving it to the vehicle list](https://github.com/Torqvoice/torqvoice/pull/700) on [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) (1 day ago)
-- [Go back to the document in the app from the designer](https://github.com/Torqvoice/torqvoice/pull/699) on [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) (1 day ago)
-- [Fix a dashboard crash when jobs come and go, and a false setup error](https://github.com/Torqvoice/torqvoice/pull/698) on [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) (1 day ago)
-- [Open a shared invoice, quote or inspection in the designer](https://github.com/Torqvoice/torqvoice/pull/697) on [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) (1 day ago)
-- [Show Paid in full instead of Record payment when nothing is due](https://github.com/Torqvoice/torqvoice/pull/696) on [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) (4 days ago)
-- [Print or export the Billing list as a report](https://github.com/Torqvoice/torqvoice/pull/695) on [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) (4 days ago)
+- [Keep blocks around a cut column table clear of placed boxes](https://github.com/Torqvoice/torqvoice/pull/713) on [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) (1 day ago)
+- [Show Tripletex as Coming soon on the cloud until its partner app is approved](https://github.com/Torqvoice/torqvoice/pull/712) on [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) (1 day ago)
+- [Fit the condition map to its width, alignment and column](https://github.com/Torqvoice/torqvoice/pull/711) on [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) (1 day ago)
+- [Give a job converted from a quote the default technician](https://github.com/Torqvoice/torqvoice/pull/710) on [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) (1 day ago)
+- [Pass the Tripletex integration settings to production](https://github.com/Torqvoice/torqvoice/pull/708) on [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) (1 day ago)
+- [Pass the Tripletex integration settings to staging](https://github.com/Torqvoice/torqvoice/pull/707) on [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) (1 day ago)
+- [Bump ws to 8.23.1 and cross-spawn to 7.1.2](https://github.com/Torqvoice/torqvoice/pull/706) on [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) (2 days ago)
+- [Add a Tripletex accounting connector](https://github.com/Torqvoice/torqvoice/pull/705) on [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) (2 days ago)
+- [Send invoices and credit notes as EHF e-invoices over Peppol](https://github.com/Torqvoice/torqvoice/pull/704) on [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) (2 days ago)
+- [Include AI in the Enterprise plan on the cloud](https://github.com/Torqvoice/torqvoice/pull/701) on [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) (3 days ago)
 
 <details>
 <summary>📊 More Stats & Activity</summary>
