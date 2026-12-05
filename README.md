@@ -117,23 +117,23 @@ const bernt = {
 ## 👷 Currently Working On
 
 - [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) - Workshop management platform built for automotive service businesses (1 day ago)
-- [sinamics/ztnet](https://github.com/sinamics/ztnet) - ZTNET - ZeroTier Web UI for Private Controllers with Multiuser and Organization Support. (6 days ago)
-- [uavmatrix/uavcast-pro-docs](https://github.com/uavmatrix/uavcast-pro-docs) -  (6 days ago)
+- [uavmatrix/uavcast-pro-docs](https://github.com/uavmatrix/uavcast-pro-docs) -  (1 day ago)
+- [sinamics/ztnet](https://github.com/sinamics/ztnet) - ZTNET - ZeroTier Web UI for Private Controllers with Multiuser and Organization Support. (1 week ago)
 - [Torqvoice/.github](https://github.com/Torqvoice/.github) -  (8 months ago)
 - [ArduPilot/ardupilot_wiki](https://github.com/ArduPilot/ardupilot_wiki) - Repository for ArduPilot wiki issues and wiki-specific website infrastructure. (10 months ago)
 
 ## 🔨 Recent Pull Requests
 
-- [Keep blocks around a cut column table clear of placed boxes](https://github.com/Torqvoice/torqvoice/pull/713) on [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) (1 day ago)
-- [Show Tripletex as Coming soon on the cloud until its partner app is approved](https://github.com/Torqvoice/torqvoice/pull/712) on [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) (1 day ago)
-- [Fit the condition map to its width, alignment and column](https://github.com/Torqvoice/torqvoice/pull/711) on [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) (1 day ago)
-- [Give a job converted from a quote the default technician](https://github.com/Torqvoice/torqvoice/pull/710) on [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) (1 day ago)
-- [Pass the Tripletex integration settings to production](https://github.com/Torqvoice/torqvoice/pull/708) on [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) (1 day ago)
-- [Pass the Tripletex integration settings to staging](https://github.com/Torqvoice/torqvoice/pull/707) on [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) (1 day ago)
-- [Bump ws to 8.23.1 and cross-spawn to 7.1.2](https://github.com/Torqvoice/torqvoice/pull/706) on [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) (2 days ago)
-- [Add a Tripletex accounting connector](https://github.com/Torqvoice/torqvoice/pull/705) on [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) (2 days ago)
-- [Send invoices and credit notes as EHF e-invoices over Peppol](https://github.com/Torqvoice/torqvoice/pull/704) on [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) (2 days ago)
-- [Include AI in the Enterprise plan on the cloud](https://github.com/Torqvoice/torqvoice/pull/701) on [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) (3 days ago)
+- [Print the plate in the title strip on invoices and quotes](https://github.com/Torqvoice/torqvoice/pull/719) on [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) (1 day ago)
+- [Translate the VAT number strings into Latvian](https://github.com/Torqvoice/torqvoice/pull/718) on [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) (1 day ago)
+- [Add search to the language picker](https://github.com/Torqvoice/torqvoice/pull/717) on [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) (1 day ago)
+- [Add Latvian as a supported locale](https://github.com/Torqvoice/torqvoice/pull/716) on [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) (1 day ago)
+- [Print the workshop&#39;s VAT number beside its registration number](https://github.com/Torqvoice/torqvoice/pull/715) on [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) (1 day ago)
+- [Add Accept less to settle an invoice for what the customer paid](https://github.com/Torqvoice/torqvoice/pull/714) on [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) (1 day ago)
+- [Keep blocks around a cut column table clear of placed boxes](https://github.com/Torqvoice/torqvoice/pull/713) on [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) (2 days ago)
+- [Show Tripletex as Coming soon on the cloud until its partner app is approved](https://github.com/Torqvoice/torqvoice/pull/712) on [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) (2 days ago)
+- [Fit the condition map to its width, alignment and column](https://github.com/Torqvoice/torqvoice/pull/711) on [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) (2 days ago)
+- [Give a job converted from a quote the default technician](https://github.com/Torqvoice/torqvoice/pull/710) on [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) (2 days ago)
 
 <details>
 <summary>📊 More Stats & Activity</summary>
@@ -148,7 +148,7 @@ const bernt = {
 
 ### ⭐ Recent Stars
 
-- [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything with agents, from app behavior down to native binaries. (1 month ago)
+- [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/GkcryMnJDM (1 month ago)
 - [storytold/filmcraft](https://github.com/storytold/filmcraft) - FilmCraft: An open-source, nonlinear video editor written from scratch in pure Rust (1 month ago)
 - [storytold/photocraft](https://github.com/storytold/photocraft) - PhotoCraft: An open-source photo editor written from scratch in pure Rust (1 month ago)
 - [storytold/artcraft](https://github.com/storytold/artcraft) - ArtCraft is an intentional crafting engine for artists, designers, and filmmakers (1 month ago)
