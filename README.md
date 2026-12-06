@@ -116,24 +116,25 @@ const bernt = {
 
 ## 👷 Currently Working On
 
-- [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) - Workshop management platform built for automotive service businesses (1 day ago)
-- [uavmatrix/uavcast-pro-docs](https://github.com/uavmatrix/uavcast-pro-docs) -  (1 day ago)
+- [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) - Fast, modern ground control station for ArduPilot and PX4 drones. Built in Rust. HUD, mission planning, vehicle setup, multi-stream video, ADS-B and swarm control. Windows, macOS and Linux. (1 day ago)
+- [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) - Workshop management platform built for automotive service businesses (2 days ago)
+- [uavmatrix/uavcast-pro-docs](https://github.com/uavmatrix/uavcast-pro-docs) -  (2 days ago)
 - [sinamics/ztnet](https://github.com/sinamics/ztnet) - ZTNET - ZeroTier Web UI for Private Controllers with Multiuser and Organization Support. (1 week ago)
-- [Torqvoice/.github](https://github.com/Torqvoice/.github) -  (8 months ago)
+- [Torqvoice/.github](https://github.com/Torqvoice/.github) -  (9 months ago)
 - [ArduPilot/ardupilot_wiki](https://github.com/ArduPilot/ardupilot_wiki) - Repository for ArduPilot wiki issues and wiki-specific website infrastructure. (10 months ago)
 
 ## 🔨 Recent Pull Requests
 
-- [Print the plate in the title strip on invoices and quotes](https://github.com/Torqvoice/torqvoice/pull/719) on [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) (1 day ago)
-- [Translate the VAT number strings into Latvian](https://github.com/Torqvoice/torqvoice/pull/718) on [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) (1 day ago)
-- [Add search to the language picker](https://github.com/Torqvoice/torqvoice/pull/717) on [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) (1 day ago)
-- [Add Latvian as a supported locale](https://github.com/Torqvoice/torqvoice/pull/716) on [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) (1 day ago)
-- [Print the workshop&#39;s VAT number beside its registration number](https://github.com/Torqvoice/torqvoice/pull/715) on [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) (1 day ago)
-- [Add Accept less to settle an invoice for what the customer paid](https://github.com/Torqvoice/torqvoice/pull/714) on [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) (1 day ago)
-- [Keep blocks around a cut column table clear of placed boxes](https://github.com/Torqvoice/torqvoice/pull/713) on [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) (2 days ago)
-- [Show Tripletex as Coming soon on the cloud until its partner app is approved](https://github.com/Torqvoice/torqvoice/pull/712) on [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) (2 days ago)
-- [Fit the condition map to its width, alignment and column](https://github.com/Torqvoice/torqvoice/pull/711) on [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) (2 days ago)
-- [Give a job converted from a quote the default technician](https://github.com/Torqvoice/torqvoice/pull/710) on [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) (2 days ago)
+- [fix: create Windows shortcuts when an Oxide install updates into MavCraft](https://github.com/uavmatrix/mavcraft/pull/176) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
+- [chore: rename Oxide GCS to MavCraft GCS](https://github.com/uavmatrix/mavcraft/pull/175) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
+- [feat: label above each vehicle on the Fly map with the values you pick](https://github.com/uavmatrix/mavcraft/pull/174) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
+- [fix: apply vehicle name and colour on the map and steady the vehicle icon](https://github.com/uavmatrix/mavcraft/pull/173) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
+- [Minimized HUD snaps into the left navigation; fill bottom-right corner](https://github.com/uavmatrix/mavcraft/pull/172) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
+- [Balloon forecast flight, cutdown button and LoRa link preset](https://github.com/uavmatrix/mavcraft/pull/171) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
+- [feat: Serial ports setup page with board connector names and a lock on this link&#39;s port](https://github.com/uavmatrix/mavcraft/pull/170) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
+- [feat: set up the harmonic notch from a flight log](https://github.com/uavmatrix/mavcraft/pull/169) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
+- [feat: balloon and rocket flights with live landing prediction](https://github.com/uavmatrix/mavcraft/pull/168) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
+- [fix: never open a Shell passthrough on a port that carries MAVLink](https://github.com/uavmatrix/mavcraft/pull/167) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
 
 <details>
 <summary>📊 More Stats & Activity</summary>
@@ -148,7 +149,8 @@ const bernt = {
 
 ### ⭐ Recent Stars
 
-- [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/GkcryMnJDM (1 month ago)
+- [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) - Fast, modern ground control station for ArduPilot and PX4 drones. Built in Rust. HUD, mission planning, vehicle setup, multi-stream video, ADS-B and swarm control. Windows, macOS and Linux. (1 day ago)
+- [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools (1 month ago)
 - [storytold/filmcraft](https://github.com/storytold/filmcraft) - FilmCraft: An open-source, nonlinear video editor written from scratch in pure Rust (1 month ago)
 - [storytold/photocraft](https://github.com/storytold/photocraft) - PhotoCraft: An open-source photo editor written from scratch in pure Rust (1 month ago)
 - [storytold/artcraft](https://github.com/storytold/artcraft) - ArtCraft is an intentional crafting engine for artists, designers, and filmmakers (1 month ago)
@@ -157,7 +159,6 @@ const bernt = {
 - [traefik/traefik](https://github.com/traefik/traefik) - The Cloud Native Application Proxy (9 months ago)
 - [custom-components/zaptec](https://github.com/custom-components/zaptec) - zaptec charger custom component for home assistant (2 years ago)
 - [leeoniya/uPlot](https://github.com/leeoniya/uPlot) - 📈 A small, fast chart for time series, lines, areas, ohlc &amp; bars (2 years ago)
-- [WebDevSimplified/parity-deals-clone](https://github.com/WebDevSimplified/parity-deals-clone) -  (2 years ago)
 
 ### 👯 Recent Followers
 
