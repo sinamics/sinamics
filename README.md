@@ -116,25 +116,25 @@ const bernt = {
 
 ## 👷 Currently Working On
 
-- [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) - Workshop management platform built for automotive service businesses (1 day ago)
 - [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) - Fast, modern ground control station for ArduPilot and PX4 drones. Built in Rust. HUD, mission planning, vehicle setup, multi-stream video, ADS-B and swarm control. Windows, macOS and Linux. (1 day ago)
-- [uavmatrix/uavcast-pro-docs](https://github.com/uavmatrix/uavcast-pro-docs) -  (5 days ago)
+- [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) - Workshop management platform built for automotive service businesses (2 days ago)
+- [uavmatrix/uavcast-pro-docs](https://github.com/uavmatrix/uavcast-pro-docs) -  (6 days ago)
 - [sinamics/ztnet](https://github.com/sinamics/ztnet) - ZTNET - ZeroTier Web UI for Private Controllers with Multiuser and Organization Support. (1 week ago)
 - [Torqvoice/.github](https://github.com/Torqvoice/.github) -  (9 months ago)
 - [ArduPilot/ardupilot_wiki](https://github.com/ArduPilot/ardupilot_wiki) - Repository for ArduPilot wiki issues and wiki-specific website infrastructure. (10 months ago)
 
 ## 🔨 Recent Pull Requests
 
-- [fix: say when PX4 needs a takeoff or landing in the mission](https://github.com/uavmatrix/mavcraft/pull/215) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
-- [fix: join PX4&#39;s long messages instead of showing them cut in two](https://github.com/uavmatrix/mavcraft/pull/214) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
-- [fix: stop Setup › Rangefinder crashing on PX4](https://github.com/uavmatrix/mavcraft/pull/213) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
-- [test: add an app UI smoke test against SITL](https://github.com/uavmatrix/mavcraft/pull/212) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
-- [Stop Safari on iPhone from breaking hydration of shared invoices](https://github.com/Torqvoice/torqvoice/pull/726) on [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) (1 day ago)
-- [fix: don&#39;t ask ArduPilot for its logs while armed](https://github.com/uavmatrix/mavcraft/pull/211) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
-- [fix: let the arrow keys move Slide to arm to the end](https://github.com/uavmatrix/mavcraft/pull/210) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
-- [fix: say &#34;arm first&#34; when Takeoff is pressed on a disarmed ArduPilot vehicle](https://github.com/uavmatrix/mavcraft/pull/209) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
-- [fix: show each vehicle type&#39;s own frame settings in Setup](https://github.com/uavmatrix/mavcraft/pull/208) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
-- [fix: keep the vehicle after reconnecting, and match float enum parameter values](https://github.com/uavmatrix/mavcraft/pull/207) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
+- [feat: rename connections in the Connections drawer](https://github.com/uavmatrix/mavcraft/pull/226) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (today)
+- [fix: show No telemetry on a UAVcast link that answers without MAVLink](https://github.com/uavmatrix/mavcraft/pull/225) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
+- [feat: add Hebrew with right-to-left layout](https://github.com/uavmatrix/mavcraft/pull/224) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
+- [feat: add Swedish, Danish and Czech UI languages](https://github.com/uavmatrix/mavcraft/pull/223) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
+- [ci: never cancel runs on main so the badge only fails on real failures](https://github.com/uavmatrix/mavcraft/pull/222) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
+- [feat: red no-telemetry badge on the HUD without dimming, and Open video in a window](https://github.com/uavmatrix/mavcraft/pull/221) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
+- [fix: give a clashing drone a new ID on ArduPilot 4.7](https://github.com/uavmatrix/mavcraft/pull/220) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
+- [feat: show a vehicle without a GPS fix at its last known position](https://github.com/uavmatrix/mavcraft/pull/219) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
+- [Add vehicles in one place: fold the Pair window into Add vehicle](https://github.com/uavmatrix/mavcraft/pull/218) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
+- [feat: compact Connections list for many vehicles](https://github.com/uavmatrix/mavcraft/pull/217) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
 
 <details>
 <summary>📊 More Stats & Activity</summary>
@@ -149,7 +149,7 @@ const bernt = {
 
 ### ⭐ Recent Stars
 
-- [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) - Fast, modern ground control station for ArduPilot and PX4 drones. Built in Rust. HUD, mission planning, vehicle setup, multi-stream video, ADS-B and swarm control. Windows, macOS and Linux. (4 days ago)
+- [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) - Fast, modern ground control station for ArduPilot and PX4 drones. Built in Rust. HUD, mission planning, vehicle setup, multi-stream video, ADS-B and swarm control. Windows, macOS and Linux. (5 days ago)
 - [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools (1 month ago)
 - [storytold/filmcraft](https://github.com/storytold/filmcraft) - FilmCraft: An open-source, nonlinear video editor written from scratch in pure Rust (1 month ago)
 - [storytold/photocraft](https://github.com/storytold/photocraft) - PhotoCraft: An open-source photo editor written from scratch in pure Rust (1 month ago)
