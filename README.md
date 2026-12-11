@@ -116,25 +116,25 @@ const bernt = {
 
 ## 👷 Currently Working On
 
-- [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) - Fast, modern ground control station for ArduPilot and PX4 drones. Built in Rust. HUD, mission planning, vehicle setup, multi-stream video, ADS-B and swarm control. Windows, macOS and Linux. (1 day ago)
-- [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) - Workshop management platform built for automotive service businesses (2 days ago)
-- [uavmatrix/uavcast-pro-docs](https://github.com/uavmatrix/uavcast-pro-docs) -  (6 days ago)
-- [sinamics/ztnet](https://github.com/sinamics/ztnet) - ZTNET - ZeroTier Web UI for Private Controllers with Multiuser and Organization Support. (1 week ago)
+- [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) - Workshop management platform built for automotive service businesses (today)
+- [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) - Open-source ground control station for ArduPilot and PX4, a modern alternative to Mission Planner and QGroundControl. Built in Rust. HUD, mission planning, vehicle setup, multi-stream video, ADS-B and swarm control. Windows, macOS and Linux. (today)
+- [uavmatrix/uavcast-pro-docs](https://github.com/uavmatrix/uavcast-pro-docs) -  (today)
+- [sinamics/ztnet](https://github.com/sinamics/ztnet) - ZTNET - ZeroTier Web UI for Private Controllers with Multiuser and Organization Support. (1 day ago)
 - [Torqvoice/.github](https://github.com/Torqvoice/.github) -  (9 months ago)
 - [ArduPilot/ardupilot_wiki](https://github.com/ArduPilot/ardupilot_wiki) - Repository for ArduPilot wiki issues and wiki-specific website infrastructure. (10 months ago)
 
 ## 🔨 Recent Pull Requests
 
-- [feat: rename connections in the Connections drawer](https://github.com/uavmatrix/mavcraft/pull/226) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (today)
-- [fix: show No telemetry on a UAVcast link that answers without MAVLink](https://github.com/uavmatrix/mavcraft/pull/225) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
-- [feat: add Hebrew with right-to-left layout](https://github.com/uavmatrix/mavcraft/pull/224) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
-- [feat: add Swedish, Danish and Czech UI languages](https://github.com/uavmatrix/mavcraft/pull/223) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
-- [ci: never cancel runs on main so the badge only fails on real failures](https://github.com/uavmatrix/mavcraft/pull/222) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
-- [feat: red no-telemetry badge on the HUD without dimming, and Open video in a window](https://github.com/uavmatrix/mavcraft/pull/221) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
-- [fix: give a clashing drone a new ID on ArduPilot 4.7](https://github.com/uavmatrix/mavcraft/pull/220) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
-- [feat: show a vehicle without a GPS fix at its last known position](https://github.com/uavmatrix/mavcraft/pull/219) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
-- [Add vehicles in one place: fold the Pair window into Add vehicle](https://github.com/uavmatrix/mavcraft/pull/218) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
-- [feat: compact Connections list for many vehicles](https://github.com/uavmatrix/mavcraft/pull/217) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
+- [Vehicle drawer: keep Flight modes open by default](https://github.com/uavmatrix/mavcraft/pull/292) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (today)
+- [fix: stop dev and CI builds from calling the update feed](https://github.com/uavmatrix/mavcraft/pull/291) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (today)
+- [feat: drag to zoom log review graphs, with zoom history and value zoom](https://github.com/uavmatrix/mavcraft/pull/290) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (today)
+- [Android: fix the crash when scanning a QR code](https://github.com/uavmatrix/mavcraft/pull/289) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (today)
+- [Connections header: count links and vehicles apart, Direct in green](https://github.com/uavmatrix/mavcraft/pull/288) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (today)
+- [fix: drag mission rows to reorder on Windows, full-width mission dock](https://github.com/uavmatrix/mavcraft/pull/287) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (today)
+- [feat: collapsible sections in every right-side settings drawer](https://github.com/uavmatrix/mavcraft/pull/286) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (today)
+- [fix: a parameter refresh during a download waits for the whole list](https://github.com/uavmatrix/mavcraft/pull/285) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (today)
+- [Fix heading spinning when VFR_HUD carries course over ground](https://github.com/uavmatrix/mavcraft/pull/284) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (today)
+- [Airspace settings: explain why they do nothing when no airspace is loaded](https://github.com/uavmatrix/mavcraft/pull/283) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (today)
 
 <details>
 <summary>📊 More Stats & Activity</summary>
@@ -149,10 +149,10 @@ const bernt = {
 
 ### ⭐ Recent Stars
 
-- [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) - Fast, modern ground control station for ArduPilot and PX4 drones. Built in Rust. HUD, mission planning, vehicle setup, multi-stream video, ADS-B and swarm control. Windows, macOS and Linux. (5 days ago)
+- [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) - Open-source ground control station for ArduPilot and PX4, a modern alternative to Mission Planner and QGroundControl. Built in Rust. HUD, mission planning, vehicle setup, multi-stream video, ADS-B and swarm control. Windows, macOS and Linux. (6 days ago)
 - [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools (1 month ago)
-- [storytold/filmcraft](https://github.com/storytold/filmcraft) - FilmCraft: An open-source, nonlinear video editor written from scratch in pure Rust (1 month ago)
-- [storytold/photocraft](https://github.com/storytold/photocraft) - PhotoCraft: An open-source photo editor written from scratch in pure Rust (1 month ago)
+- [storytold/filmcraft](https://github.com/storytold/filmcraft) - FilmCraft: An open-source, nonlinear video editor written from scratch in pure Rust (2 months ago)
+- [storytold/photocraft](https://github.com/storytold/photocraft) - PhotoCraft: An open-source photo editor written from scratch in pure Rust (2 months ago)
 - [storytold/artcraft](https://github.com/storytold/artcraft) - ArtCraft is an intentional crafting engine for artists, designers, and filmmakers (2 months ago)
 - [n0-computer/iroh](https://github.com/n0-computer/iroh) - IP addresses break, dial keys instead. A library that adds QUIC &#43; NAT Traversal to your apps. (2 months ago)
 - [sinamics/ztnet](https://github.com/sinamics/ztnet) - ZTNET - ZeroTier Web UI for Private Controllers with Multiuser and Organization Support. (7 months ago)
