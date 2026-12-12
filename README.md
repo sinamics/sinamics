@@ -116,25 +116,25 @@ const bernt = {
 
 ## 👷 Currently Working On
 
-- [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) - Workshop management platform built for automotive service businesses (today)
 - [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) - Open-source ground control station for ArduPilot and PX4, a modern alternative to Mission Planner and QGroundControl. Built in Rust. HUD, mission planning, vehicle setup, multi-stream video, ADS-B and swarm control. Windows, macOS and Linux. (today)
-- [uavmatrix/uavcast-pro-docs](https://github.com/uavmatrix/uavcast-pro-docs) -  (today)
-- [sinamics/ztnet](https://github.com/sinamics/ztnet) - ZTNET - ZeroTier Web UI for Private Controllers with Multiuser and Organization Support. (1 day ago)
+- [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) - Workshop management platform built for automotive service businesses (1 day ago)
+- [uavmatrix/uavcast-pro-docs](https://github.com/uavmatrix/uavcast-pro-docs) -  (1 day ago)
+- [sinamics/ztnet](https://github.com/sinamics/ztnet) - ZTNET - ZeroTier Web UI for Private Controllers with Multiuser and Organization Support. (2 days ago)
 - [Torqvoice/.github](https://github.com/Torqvoice/.github) -  (9 months ago)
 - [ArduPilot/ardupilot_wiki](https://github.com/ArduPilot/ardupilot_wiki) - Repository for ArduPilot wiki issues and wiki-specific website infrastructure. (10 months ago)
 
 ## 🔨 Recent Pull Requests
 
-- [Vehicle drawer: keep Flight modes open by default](https://github.com/uavmatrix/mavcraft/pull/292) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (today)
-- [fix: stop dev and CI builds from calling the update feed](https://github.com/uavmatrix/mavcraft/pull/291) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (today)
-- [feat: drag to zoom log review graphs, with zoom history and value zoom](https://github.com/uavmatrix/mavcraft/pull/290) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (today)
-- [Android: fix the crash when scanning a QR code](https://github.com/uavmatrix/mavcraft/pull/289) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (today)
-- [Connections header: count links and vehicles apart, Direct in green](https://github.com/uavmatrix/mavcraft/pull/288) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (today)
-- [fix: drag mission rows to reorder on Windows, full-width mission dock](https://github.com/uavmatrix/mavcraft/pull/287) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (today)
-- [feat: collapsible sections in every right-side settings drawer](https://github.com/uavmatrix/mavcraft/pull/286) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (today)
-- [fix: a parameter refresh during a download waits for the whole list](https://github.com/uavmatrix/mavcraft/pull/285) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (today)
-- [Fix heading spinning when VFR_HUD carries course over ground](https://github.com/uavmatrix/mavcraft/pull/284) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (today)
-- [Airspace settings: explain why they do nothing when no airspace is loaded](https://github.com/uavmatrix/mavcraft/pull/283) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (today)
+- [feat(share): video, viewer count on the rail, survive relay restarts](https://github.com/uavmatrix/mavcraft/pull/352) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (today)
+- [feat(share): send each vehicle&#39;s map icon frame to the viewer](https://github.com/uavmatrix/mavcraft/pull/351) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (today)
+- [feat: share a read-only view with a private link](https://github.com/uavmatrix/mavcraft/pull/350) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (today)
+- [fix: hide the Terrain chip when TERRAIN_ENABLE is 0](https://github.com/uavmatrix/mavcraft/pull/349) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (today)
+- [feat: pop out the Fly panel as video &#43; HUD together, never lose the HUD](https://github.com/uavmatrix/mavcraft/pull/348) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (today)
+- [fix: ask &#34;Needs arming first&#34; from every entry point](https://github.com/uavmatrix/mavcraft/pull/347) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (today)
+- [feat: ask to arm first instead of commands that silently do nothing](https://github.com/uavmatrix/mavcraft/pull/346) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (today)
+- [fix: say when the flight mode ignores the joystick](https://github.com/uavmatrix/mavcraft/pull/345) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (today)
+- [fix: keep formations together on group commands and fly them with planes](https://github.com/uavmatrix/mavcraft/pull/344) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (today)
+- [Simulator home: start at the last connected drone&#39;s home](https://github.com/uavmatrix/mavcraft/pull/343) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (today)
 
 <details>
 <summary>📊 More Stats & Activity</summary>
@@ -149,8 +149,8 @@ const bernt = {
 
 ### ⭐ Recent Stars
 
-- [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) - Open-source ground control station for ArduPilot and PX4, a modern alternative to Mission Planner and QGroundControl. Built in Rust. HUD, mission planning, vehicle setup, multi-stream video, ADS-B and swarm control. Windows, macOS and Linux. (6 days ago)
-- [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools (1 month ago)
+- [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) - Open-source ground control station for ArduPilot and PX4, a modern alternative to Mission Planner and QGroundControl. Built in Rust. HUD, mission planning, vehicle setup, multi-stream video, ADS-B and swarm control. Windows, macOS and Linux. (1 week ago)
+- [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools (2 months ago)
 - [storytold/filmcraft](https://github.com/storytold/filmcraft) - FilmCraft: An open-source, nonlinear video editor written from scratch in pure Rust (2 months ago)
 - [storytold/photocraft](https://github.com/storytold/photocraft) - PhotoCraft: An open-source photo editor written from scratch in pure Rust (2 months ago)
 - [storytold/artcraft](https://github.com/storytold/artcraft) - ArtCraft is an intentional crafting engine for artists, designers, and filmmakers (2 months ago)
