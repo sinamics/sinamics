@@ -117,24 +117,24 @@ const bernt = {
 ## 👷 Currently Working On
 
 - [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) - Open-source ground control station for ArduPilot and PX4, a modern alternative to Mission Planner and QGroundControl. Built in Rust. HUD, mission planning, vehicle setup, multi-stream video, ADS-B and swarm control. Windows, macOS and Linux. (today)
-- [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) - Workshop management platform built for automotive service businesses (1 day ago)
-- [uavmatrix/uavcast-pro-docs](https://github.com/uavmatrix/uavcast-pro-docs) -  (1 day ago)
-- [sinamics/ztnet](https://github.com/sinamics/ztnet) - ZTNET - ZeroTier Web UI for Private Controllers with Multiuser and Organization Support. (2 days ago)
+- [uavmatrix/uavcast-pro-docs](https://github.com/uavmatrix/uavcast-pro-docs) -  (today)
+- [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) - Workshop management platform built for automotive service businesses (2 days ago)
+- [sinamics/ztnet](https://github.com/sinamics/ztnet) - ZTNET - ZeroTier Web UI for Private Controllers with Multiuser and Organization Support. (3 days ago)
 - [Torqvoice/.github](https://github.com/Torqvoice/.github) -  (9 months ago)
 - [ArduPilot/ardupilot_wiki](https://github.com/ArduPilot/ardupilot_wiki) - Repository for ArduPilot wiki issues and wiki-specific website infrastructure. (10 months ago)
 
 ## 🔨 Recent Pull Requests
 
-- [feat(share): video, viewer count on the rail, survive relay restarts](https://github.com/uavmatrix/mavcraft/pull/352) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (today)
-- [feat(share): send each vehicle&#39;s map icon frame to the viewer](https://github.com/uavmatrix/mavcraft/pull/351) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (today)
-- [feat: share a read-only view with a private link](https://github.com/uavmatrix/mavcraft/pull/350) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (today)
-- [fix: hide the Terrain chip when TERRAIN_ENABLE is 0](https://github.com/uavmatrix/mavcraft/pull/349) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (today)
-- [feat: pop out the Fly panel as video &#43; HUD together, never lose the HUD](https://github.com/uavmatrix/mavcraft/pull/348) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (today)
-- [fix: ask &#34;Needs arming first&#34; from every entry point](https://github.com/uavmatrix/mavcraft/pull/347) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (today)
-- [feat: ask to arm first instead of commands that silently do nothing](https://github.com/uavmatrix/mavcraft/pull/346) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (today)
-- [fix: say when the flight mode ignores the joystick](https://github.com/uavmatrix/mavcraft/pull/345) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (today)
-- [fix: keep formations together on group commands and fly them with planes](https://github.com/uavmatrix/mavcraft/pull/344) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (today)
-- [Simulator home: start at the last connected drone&#39;s home](https://github.com/uavmatrix/mavcraft/pull/343) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (today)
+- [All SITL: heli flight, copter over the direct link, ffmpeg video sources](https://github.com/uavmatrix/mavcraft/pull/381) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (today)
+- [fix: signing disconnect hang and key removal; test signing, inspector, CoT and log download in All SITL](https://github.com/uavmatrix/mavcraft/pull/380) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (today)
+- [test: fly more copter frames and drive rover and boat missions in All SITL](https://github.com/uavmatrix/mavcraft/pull/379) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (today)
+- [feat(setup): WiFi module page for ESP8266/ESP32 telemetry bridges](https://github.com/uavmatrix/mavcraft/pull/378) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (today)
+- [feat(joystick): controller drawing on the Joystick page](https://github.com/uavmatrix/mavcraft/pull/377) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (today)
+- [feat(setup): parachute setup page, ground test and in-flight release](https://github.com/uavmatrix/mavcraft/pull/376) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (today)
+- [feat: battery monitor setup for every monitor with Mission Planner sensor and board presets](https://github.com/uavmatrix/mavcraft/pull/375) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (today)
+- [fix(share): keep sharing video off the Fly page](https://github.com/uavmatrix/mavcraft/pull/374) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (today)
+- [feat: antenna tracker page in Setup with servo setup and test move](https://github.com/uavmatrix/mavcraft/pull/373) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (today)
+- [MavCraft docs: Share link and privacy page](https://github.com/uavmatrix/uavcast-pro-docs/pull/36) on [uavmatrix/uavcast-pro-docs](https://github.com/uavmatrix/uavcast-pro-docs) (today)
 
 <details>
 <summary>📊 More Stats & Activity</summary>
