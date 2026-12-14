@@ -116,25 +116,25 @@ const bernt = {
 
 ## 👷 Currently Working On
 
-- [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) - Open-source ground control station for ArduPilot and PX4, a modern alternative to Mission Planner and QGroundControl. Built in Rust. HUD, mission planning, vehicle setup, multi-stream video, ADS-B and swarm control. Windows, macOS and Linux. (today)
-- [uavmatrix/uavcast-pro-docs](https://github.com/uavmatrix/uavcast-pro-docs) -  (today)
-- [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) - Workshop management platform built for automotive service businesses (2 days ago)
-- [sinamics/ztnet](https://github.com/sinamics/ztnet) - ZTNET - ZeroTier Web UI for Private Controllers with Multiuser and Organization Support. (3 days ago)
+- [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) - Open-source ground control station for ArduPilot and PX4, a modern alternative to Mission Planner and QGroundControl. Built in Rust. HUD, mission planning, vehicle setup, multi-stream video, ADS-B and swarm control. Windows, macOS and Linux. (1 day ago)
+- [uavmatrix/uavcast-pro-docs](https://github.com/uavmatrix/uavcast-pro-docs) -  (1 day ago)
+- [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) - Workshop management platform built for automotive service businesses (3 days ago)
+- [sinamics/ztnet](https://github.com/sinamics/ztnet) - ZTNET - ZeroTier Web UI for Private Controllers with Multiuser and Organization Support. (4 days ago)
 - [Torqvoice/.github](https://github.com/Torqvoice/.github) -  (9 months ago)
-- [ArduPilot/ardupilot_wiki](https://github.com/ArduPilot/ardupilot_wiki) - Repository for ArduPilot wiki issues and wiki-specific website infrastructure. (10 months ago)
+- [ArduPilot/ardupilot_wiki](https://github.com/ArduPilot/ardupilot_wiki) - Repository for ArduPilot wiki issues and wiki-specific website infrastructure. (11 months ago)
 
 ## 🔨 Recent Pull Requests
 
-- [All SITL: heli flight, copter over the direct link, ffmpeg video sources](https://github.com/uavmatrix/mavcraft/pull/381) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (today)
-- [fix: signing disconnect hang and key removal; test signing, inspector, CoT and log download in All SITL](https://github.com/uavmatrix/mavcraft/pull/380) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (today)
-- [test: fly more copter frames and drive rover and boat missions in All SITL](https://github.com/uavmatrix/mavcraft/pull/379) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (today)
-- [feat(setup): WiFi module page for ESP8266/ESP32 telemetry bridges](https://github.com/uavmatrix/mavcraft/pull/378) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (today)
-- [feat(joystick): controller drawing on the Joystick page](https://github.com/uavmatrix/mavcraft/pull/377) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (today)
-- [feat(setup): parachute setup page, ground test and in-flight release](https://github.com/uavmatrix/mavcraft/pull/376) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (today)
-- [feat: battery monitor setup for every monitor with Mission Planner sensor and board presets](https://github.com/uavmatrix/mavcraft/pull/375) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (today)
-- [fix(share): keep sharing video off the Fly page](https://github.com/uavmatrix/mavcraft/pull/374) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (today)
-- [feat: antenna tracker page in Setup with servo setup and test move](https://github.com/uavmatrix/mavcraft/pull/373) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (today)
-- [MavCraft docs: Share link and privacy page](https://github.com/uavmatrix/uavcast-pro-docs/pull/36) on [uavmatrix/uavcast-pro-docs](https://github.com/uavmatrix/uavcast-pro-docs) (today)
+- [MavCraft AI assistant: changes the app&#39;s own settings, with Undo](https://github.com/uavmatrix/uavcast-pro-docs/pull/38) on [uavmatrix/uavcast-pro-docs](https://github.com/uavmatrix/uavcast-pro-docs) (1 day ago)
+- [feat: AI assistant changes the app&#39;s own settings, with Undo](https://github.com/uavmatrix/mavcraft/pull/389) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
+- [Show a readable message when the web view is too old](https://github.com/uavmatrix/mavcraft/pull/388) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
+- [feat: assistant prepares Fly view buttons and servo drops at a waypoint](https://github.com/uavmatrix/mavcraft/pull/387) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
+- [feat: copy button on AI assistant messages](https://github.com/uavmatrix/mavcraft/pull/386) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
+- [fix: AI assistant &#34;Invalid signature in thinking block&#34; error](https://github.com/uavmatrix/mavcraft/pull/385) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
+- [feat: grow AI assistant input to three lines](https://github.com/uavmatrix/mavcraft/pull/384) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
+- [Changelog: v6.6.1](https://github.com/uavmatrix/uavcast-pro-docs/pull/37) on [uavmatrix/uavcast-pro-docs](https://github.com/uavmatrix/uavcast-pro-docs) (1 day ago)
+- [fix: show loading while a picked drone&#39;s parameters arrive, and switch instantly to one seen before](https://github.com/uavmatrix/mavcraft/pull/383) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
+- [All SITL: warning rules on a real flight, flight controls through the app](https://github.com/uavmatrix/mavcraft/pull/382) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
 
 <details>
 <summary>📊 More Stats & Activity</summary>
