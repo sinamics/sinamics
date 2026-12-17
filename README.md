@@ -116,25 +116,25 @@ const bernt = {
 
 ## 👷 Currently Working On
 
+- [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) - Workshop management platform built for automotive service businesses (1 day ago)
 - [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) - Open-source ground control station for ArduPilot and PX4, a modern alternative to Mission Planner and QGroundControl. Built in Rust. HUD, mission planning, vehicle setup, multi-stream video, ADS-B and swarm control. Windows, macOS and Linux. (1 day ago)
-- [uavmatrix/uavcast-pro-docs](https://github.com/uavmatrix/uavcast-pro-docs) -  (2 days ago)
-- [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) - Workshop management platform built for automotive service businesses (5 days ago)
-- [sinamics/ztnet](https://github.com/sinamics/ztnet) - ZTNET - ZeroTier Web UI for Private Controllers with Multiuser and Organization Support. (6 days ago)
+- [uavmatrix/uavcast-pro-docs](https://github.com/uavmatrix/uavcast-pro-docs) -  (3 days ago)
+- [sinamics/ztnet](https://github.com/sinamics/ztnet) - ZTNET - ZeroTier Web UI for Private Controllers with Multiuser and Organization Support. (1 week ago)
 - [Torqvoice/.github](https://github.com/Torqvoice/.github) -  (9 months ago)
 - [ArduPilot/ardupilot_wiki](https://github.com/ArduPilot/ardupilot_wiki) - Repository for ArduPilot wiki issues and wiki-specific website infrastructure. (11 months ago)
 
 ## 🔨 Recent Pull Requests
 
-- [fix(sim): make Plan › Fly in simulator › Start mission work first time](https://github.com/uavmatrix/mavcraft/pull/421) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
-- [feat(plan): right-click menu on mission points on every map](https://github.com/uavmatrix/mavcraft/pull/420) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
-- [feat(plan): one Add menu and a More menu so the toolbar never overflows](https://github.com/uavmatrix/mavcraft/pull/419) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
-- [fix(plan): keep a package delivery as one item in the table and on every map](https://github.com/uavmatrix/mavcraft/pull/418) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
-- [feat(msp): restart INAV/Betaflight boards into DFU and install INAV release builds](https://github.com/uavmatrix/mavcraft/pull/417) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
-- [feat(msp): Setup › Accelerometer and Compass calibration for INAV and Betaflight](https://github.com/uavmatrix/mavcraft/pull/416) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
-- [feat(msp): Setup › OSD layout for INAV boards](https://github.com/uavmatrix/mavcraft/pull/415) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
-- [feat(msp): Setup › Servos for INAV boards](https://github.com/uavmatrix/mavcraft/pull/414) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
-- [feat(msp): Setup › Frame (mixer) for INAV and Betaflight boards](https://github.com/uavmatrix/mavcraft/pull/413) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (2 days ago)
-- [feat(msp): Setup › Motors hold-to-spin motor test for INAV and Betaflight boards](https://github.com/uavmatrix/mavcraft/pull/412) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (2 days ago)
+- [test: restart Betaflight SITL when its MSP port never accepts](https://github.com/uavmatrix/mavcraft/pull/552) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
+- [ci(sitl): correct the controls job timeout comment](https://github.com/uavmatrix/mavcraft/pull/551) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
+- [fix: translate every UI string into all 25 languages and fail CI on missing ones](https://github.com/uavmatrix/mavcraft/pull/550) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
+- [docs(claude): bug hunt notes for non-quad vehicles](https://github.com/uavmatrix/mavcraft/pull/549) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
+- [Bug hunt notes: PX4 setup](https://github.com/uavmatrix/mavcraft/pull/548) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
+- [perf(gadgets): touch the DOM only when a gadget&#39;s value changes](https://github.com/uavmatrix/mavcraft/pull/547) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
+- [Navigation labels fit the rail in every language](https://github.com/uavmatrix/mavcraft/pull/546) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
+- [Pressing 4 no longer opens Params with &#34;4&#34; in its search](https://github.com/uavmatrix/mavcraft/pull/545) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
+- [fix(setup): PX4 Actuators lists AUX and CAN outputs, not only MAIN](https://github.com/uavmatrix/mavcraft/pull/544) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
+- [fix(setup): PX4 plane waypoint speed is the trim airspeed](https://github.com/uavmatrix/mavcraft/pull/543) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
 
 <details>
 <summary>📊 More Stats & Activity</summary>
