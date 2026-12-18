@@ -118,23 +118,23 @@ const bernt = {
 
 - [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) - Workshop management platform built for automotive service businesses (1 day ago)
 - [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) - Open-source ground control station for ArduPilot and PX4, a modern alternative to Mission Planner and QGroundControl. Built in Rust. HUD, mission planning, vehicle setup, multi-stream video, ADS-B and swarm control. Windows, macOS and Linux. (1 day ago)
-- [uavmatrix/uavcast-pro-docs](https://github.com/uavmatrix/uavcast-pro-docs) -  (3 days ago)
+- [uavmatrix/uavcast-pro-docs](https://github.com/uavmatrix/uavcast-pro-docs) -  (1 day ago)
 - [sinamics/ztnet](https://github.com/sinamics/ztnet) - ZTNET - ZeroTier Web UI for Private Controllers with Multiuser and Organization Support. (1 week ago)
 - [Torqvoice/.github](https://github.com/Torqvoice/.github) -  (9 months ago)
 - [ArduPilot/ardupilot_wiki](https://github.com/ArduPilot/ardupilot_wiki) - Repository for ArduPilot wiki issues and wiki-specific website infrastructure. (11 months ago)
 
 ## 🔨 Recent Pull Requests
 
-- [test: restart Betaflight SITL when its MSP port never accepts](https://github.com/uavmatrix/mavcraft/pull/552) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
-- [ci(sitl): correct the controls job timeout comment](https://github.com/uavmatrix/mavcraft/pull/551) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
-- [fix: translate every UI string into all 25 languages and fail CI on missing ones](https://github.com/uavmatrix/mavcraft/pull/550) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
-- [docs(claude): bug hunt notes for non-quad vehicles](https://github.com/uavmatrix/mavcraft/pull/549) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
-- [Bug hunt notes: PX4 setup](https://github.com/uavmatrix/mavcraft/pull/548) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
-- [perf(gadgets): touch the DOM only when a gadget&#39;s value changes](https://github.com/uavmatrix/mavcraft/pull/547) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
-- [Navigation labels fit the rail in every language](https://github.com/uavmatrix/mavcraft/pull/546) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
-- [Pressing 4 no longer opens Params with &#34;4&#34; in its search](https://github.com/uavmatrix/mavcraft/pull/545) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
-- [fix(setup): PX4 Actuators lists AUX and CAN outputs, not only MAIN](https://github.com/uavmatrix/mavcraft/pull/544) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
-- [fix(setup): PX4 plane waypoint speed is the trim airspeed](https://github.com/uavmatrix/mavcraft/pull/543) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
+- [docs(mavcraft): assistant diagnoses problems from flight logs](https://github.com/uavmatrix/uavcast-pro-docs/pull/41) on [uavmatrix/uavcast-pro-docs](https://github.com/uavmatrix/uavcast-pro-docs) (1 day ago)
+- [feat: assistant reads flight logs and diagnoses crashes, failsafes, arming and vibration](https://github.com/uavmatrix/mavcraft/pull/694) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
+- [feat: assistant knows every drone by the name MavCraft shows](https://github.com/uavmatrix/mavcraft/pull/693) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
+- [fix(video): drop a link window&#39;s note only once the window is open and still wanted](https://github.com/uavmatrix/mavcraft/pull/692) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
+- [fix(fly): also try the spot whose title bar ends at a card&#39;s top edge](https://github.com/uavmatrix/mavcraft/pull/691) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
+- [fix(video): keep a link camera&#39;s window waiting when the link closes before it opens](https://github.com/uavmatrix/mavcraft/pull/690) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
+- [fix(video): a camera the user closed stays closed after a restart](https://github.com/uavmatrix/mavcraft/pull/689) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
+- [fix(video): name the .mkv file while an H.265 stream records, not .mp4](https://github.com/uavmatrix/mavcraft/pull/688) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
+- [fix(fly): keep the main video name, stats chip and HUD clear of the telemetry strip](https://github.com/uavmatrix/mavcraft/pull/687) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
+- [fix(fly): cards with no room left do not pile up on one spot over the Fly panel](https://github.com/uavmatrix/mavcraft/pull/686) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
 
 <details>
 <summary>📊 More Stats & Activity</summary>
