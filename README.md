@@ -25,13 +25,11 @@ I build things that connect: private networks, drones and the software small bus
 - 💬 **Ask me about:** web dev, networking, automation, drones
 - ⚡ **Fun fact:** I automate everything, including this profile
 
+
 <h3>🧰 Toolbox</h3>
 
 <p align="left">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,rust,py,bash,react,nextjs,tailwind,nodejs,express,postgres,mongodb,sqlite,prisma,docker,kubernetes,githubactions,linux,raspberrypi&theme=dark&perline=10">
-    <img alt="TypeScript, JavaScript, Rust, Python, Bash, React, Next.js, Tailwind, Node, Express, PostgreSQL, MongoDB, SQLite, Prisma, Docker, Kubernetes, GitHub Actions, Linux, Raspberry Pi" src="https://skillicons.dev/icons?i=ts,js,rust,py,bash,react,nextjs,tailwind,nodejs,express,postgres,mongodb,sqlite,prisma,docker,kubernetes,githubactions,linux,raspberrypi&theme=light&perline=10">
-  </picture>
+  <img alt="TypeScript, JavaScript, Rust, Python, Bash, React, Next.js, Tailwind, Node, Express, PostgreSQL, MongoDB, SQLite, Prisma, Docker, Kubernetes, GitHub Actions, Linux, Raspberry Pi" src="https://skillicons.dev/icons?i=ts,js,rust,py,bash,react,nextjs,tailwind,nodejs,express,postgres,mongodb,sqlite,prisma,docker,kubernetes,githubactions,linux,raspberrypi&theme=dark&perline=10">
 </p>
 
 <h3>🚀 Things I've built</h3>
@@ -67,12 +65,12 @@ I build things that connect: private networks, drones and the software small bus
 
 **Latest pull requests**
 
+- [Gadget groups: free layout, pop-out, card look, resize; Flight controls buttons in row/column/grid](https://github.com/uavmatrix/mavcraft/pull/703) <sub>uavmatrix/mavcraft · today</sub>
 - [fix: gadget Appearance panel stays put and scrolls when the gadget is resized](https://github.com/uavmatrix/mavcraft/pull/702) <sub>uavmatrix/mavcraft · today</sub>
 - [feat: play camera sound from UAVcast direct link drones](https://github.com/uavmatrix/mavcraft/pull/701) <sub>uavmatrix/mavcraft · today</sub>
 - [feat: button size settings for gadget buttons, per gadget and per button](https://github.com/uavmatrix/mavcraft/pull/700) <sub>uavmatrix/mavcraft · today</sub>
 - [feat: group gadgets together on the Fly view](https://github.com/uavmatrix/mavcraft/pull/699) <sub>uavmatrix/mavcraft · today</sub>
 - [feat: allow several Flight controls rows, each with its own title](https://github.com/uavmatrix/mavcraft/pull/698) <sub>uavmatrix/mavcraft · today</sub>
-- [feat: open hidden Fly views straight into their own window](https://github.com/uavmatrix/mavcraft/pull/697) <sub>uavmatrix/mavcraft · today</sub>
 
 </td>
 </tr>
