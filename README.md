@@ -55,9 +55,9 @@ I build things that connect: private networks, drones and the software small bus
 
 **Recently active in**
 
+- [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) <sub>today</sub>
+- [uavmatrix/uavcast-pro-docs](https://github.com/uavmatrix/uavcast-pro-docs) <sub>today</sub>
 - [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) <sub>1 day ago</sub>
-- [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) <sub>1 day ago</sub>
-- [uavmatrix/uavcast-pro-docs](https://github.com/uavmatrix/uavcast-pro-docs) <sub>1 day ago</sub>
 - [sinamics/ztnet](https://github.com/sinamics/ztnet) <sub>1 week ago</sub>
 - [Torqvoice/.github](https://github.com/Torqvoice/.github) <sub>9 months ago</sub>
 - [ArduPilot/ardupilot_wiki](https://github.com/ArduPilot/ardupilot_wiki) <sub>11 months ago</sub>
@@ -67,12 +67,12 @@ I build things that connect: private networks, drones and the software small bus
 
 **Latest pull requests**
 
-- [docs(mavcraft): assistant diagnoses problems from flight logs](https://github.com/uavmatrix/uavcast-pro-docs/pull/41) <sub>uavmatrix/uavcast-pro-docs · 1 day ago</sub>
-- [feat: assistant reads flight logs and diagnoses crashes, failsafes, arming and vibration](https://github.com/uavmatrix/mavcraft/pull/694) <sub>uavmatrix/mavcraft · 1 day ago</sub>
-- [feat: assistant knows every drone by the name MavCraft shows](https://github.com/uavmatrix/mavcraft/pull/693) <sub>uavmatrix/mavcraft · 1 day ago</sub>
-- [fix(video): drop a link window&#39;s note only once the window is open and still wanted](https://github.com/uavmatrix/mavcraft/pull/692) <sub>uavmatrix/mavcraft · 1 day ago</sub>
-- [fix(fly): also try the spot whose title bar ends at a card&#39;s top edge](https://github.com/uavmatrix/mavcraft/pull/691) <sub>uavmatrix/mavcraft · 1 day ago</sub>
-- [fix(video): keep a link camera&#39;s window waiting when the link closes before it opens](https://github.com/uavmatrix/mavcraft/pull/690) <sub>uavmatrix/mavcraft · 1 day ago</sub>
+- [fix: gadget Appearance panel stays put and scrolls when the gadget is resized](https://github.com/uavmatrix/mavcraft/pull/702) <sub>uavmatrix/mavcraft · today</sub>
+- [feat: play camera sound from UAVcast direct link drones](https://github.com/uavmatrix/mavcraft/pull/701) <sub>uavmatrix/mavcraft · today</sub>
+- [feat: button size settings for gadget buttons, per gadget and per button](https://github.com/uavmatrix/mavcraft/pull/700) <sub>uavmatrix/mavcraft · today</sub>
+- [feat: group gadgets together on the Fly view](https://github.com/uavmatrix/mavcraft/pull/699) <sub>uavmatrix/mavcraft · today</sub>
+- [feat: allow several Flight controls rows, each with its own title](https://github.com/uavmatrix/mavcraft/pull/698) <sub>uavmatrix/mavcraft · today</sub>
+- [feat: open hidden Fly views straight into their own window](https://github.com/uavmatrix/mavcraft/pull/697) <sub>uavmatrix/mavcraft · today</sub>
 
 </td>
 </tr>
