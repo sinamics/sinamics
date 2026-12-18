@@ -25,13 +25,11 @@ I build things that connect: private networks, drones and the software small bus
 - 💬 **Ask me about:** web dev, networking, automation, drones
 - ⚡ **Fun fact:** I automate everything, including this profile
 
+<!-- skillicons URLs contain commas, so they cannot go in a <picture> srcset -->
 <h3>🧰 Toolbox</h3>
 
 <p align="left">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,rust,py,bash,react,nextjs,tailwind,nodejs,express,postgres,mongodb,sqlite,prisma,docker,kubernetes,githubactions,linux,raspberrypi&theme=dark&perline=10">
-    <img alt="TypeScript, JavaScript, Rust, Python, Bash, React, Next.js, Tailwind, Node, Express, PostgreSQL, MongoDB, SQLite, Prisma, Docker, Kubernetes, GitHub Actions, Linux, Raspberry Pi" src="https://skillicons.dev/icons?i=ts,js,rust,py,bash,react,nextjs,tailwind,nodejs,express,postgres,mongodb,sqlite,prisma,docker,kubernetes,githubactions,linux,raspberrypi&theme=light&perline=10">
-  </picture>
+  <img alt="TypeScript, JavaScript, Rust, Python, Bash, React, Next.js, Tailwind, Node, Express, PostgreSQL, MongoDB, SQLite, Prisma, Docker, Kubernetes, GitHub Actions, Linux, Raspberry Pi" src="https://skillicons.dev/icons?i=ts,js,rust,py,bash,react,nextjs,tailwind,nodejs,express,postgres,mongodb,sqlite,prisma,docker,kubernetes,githubactions,linux,raspberrypi&theme=dark&perline=10">
 </p>
 
 <h3>🚀 Things I've built</h3>
