@@ -116,25 +116,26 @@ const bernt = {
 
 ## 👷 Currently Working On
 
-- [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) - Workshop management platform built for automotive service businesses (1 day ago)
 - [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) - Open-source ground control station for ArduPilot and PX4, a modern alternative to Mission Planner and QGroundControl. Built in Rust. HUD, mission planning, vehicle setup, multi-stream video, ADS-B and swarm control. Windows, macOS and Linux. (1 day ago)
 - [uavmatrix/uavcast-pro-docs](https://github.com/uavmatrix/uavcast-pro-docs) -  (1 day ago)
+- [uavmatrix/mavcraft-plugins](https://github.com/uavmatrix/mavcraft-plugins) -  (1 day ago)
+- [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) - Workshop management platform built for automotive service businesses (2 days ago)
 - [sinamics/ztnet](https://github.com/sinamics/ztnet) - ZTNET - ZeroTier Web UI for Private Controllers with Multiuser and Organization Support. (1 week ago)
 - [Torqvoice/.github](https://github.com/Torqvoice/.github) -  (9 months ago)
 - [ArduPilot/ardupilot_wiki](https://github.com/ArduPilot/ardupilot_wiki) - Repository for ArduPilot wiki issues and wiki-specific website infrastructure. (11 months ago)
 
 ## 🔨 Recent Pull Requests
 
-- [docs(mavcraft): assistant diagnoses problems from flight logs](https://github.com/uavmatrix/uavcast-pro-docs/pull/41) on [uavmatrix/uavcast-pro-docs](https://github.com/uavmatrix/uavcast-pro-docs) (1 day ago)
-- [feat: assistant reads flight logs and diagnoses crashes, failsafes, arming and vibration](https://github.com/uavmatrix/mavcraft/pull/694) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
-- [feat: assistant knows every drone by the name MavCraft shows](https://github.com/uavmatrix/mavcraft/pull/693) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
-- [fix(video): drop a link window&#39;s note only once the window is open and still wanted](https://github.com/uavmatrix/mavcraft/pull/692) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
-- [fix(fly): also try the spot whose title bar ends at a card&#39;s top edge](https://github.com/uavmatrix/mavcraft/pull/691) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
-- [fix(video): keep a link camera&#39;s window waiting when the link closes before it opens](https://github.com/uavmatrix/mavcraft/pull/690) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
-- [fix(video): a camera the user closed stays closed after a restart](https://github.com/uavmatrix/mavcraft/pull/689) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
-- [fix(video): name the .mkv file while an H.265 stream records, not .mp4](https://github.com/uavmatrix/mavcraft/pull/688) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
-- [fix(fly): keep the main video name, stats chip and HUD clear of the telemetry strip](https://github.com/uavmatrix/mavcraft/pull/687) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
-- [fix(fly): cards with no room left do not pile up on one spot over the Fly panel](https://github.com/uavmatrix/mavcraft/pull/686) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
+- [feat: open plugin registry with the Rain watch example plugin](https://github.com/uavmatrix/mavcraft-plugins/pull/1) on [uavmatrix/mavcraft-plugins](https://github.com/uavmatrix/mavcraft-plugins) (1 day ago)
+- [docs(readme): name INAV and Betaflight in the intro and badge](https://github.com/uavmatrix/mavcraft/pull/719) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
+- [feat: plugins with a Plugins page, a signed registry and the Agent MCP as a plugin](https://github.com/uavmatrix/mavcraft/pull/718) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
+- [Changelog: v6.6.4](https://github.com/uavmatrix/uavcast-pro-docs/pull/44) on [uavmatrix/uavcast-pro-docs](https://github.com/uavmatrix/uavcast-pro-docs) (1 day ago)
+- [docs: show the round cockpit instruments in the README](https://github.com/uavmatrix/mavcraft/pull/717) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
+- [docs(mavcraft): agent control (MCP) page](https://github.com/uavmatrix/uavcast-pro-docs/pull/43) on [uavmatrix/uavcast-pro-docs](https://github.com/uavmatrix/uavcast-pro-docs) (1 day ago)
+- [feat: let AI agents fly simulated vehicles over MCP](https://github.com/uavmatrix/mavcraft/pull/716) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
+- [feat: round cockpit instruments (attitude, gauges, compass/HSI, turn coordinator, clock)](https://github.com/uavmatrix/mavcraft/pull/715) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
+- [feat: run PX4 SITL in the built-in simulator](https://github.com/uavmatrix/mavcraft/pull/714) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
+- [feat: weather on the map and OGN glider traffic](https://github.com/uavmatrix/mavcraft/pull/713) on [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) (1 day ago)
 
 <details>
 <summary>📊 More Stats & Activity</summary>
@@ -149,7 +150,7 @@ const bernt = {
 
 ### ⭐ Recent Stars
 
-- [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) - Open-source ground control station for ArduPilot and PX4, a modern alternative to Mission Planner and QGroundControl. Built in Rust. HUD, mission planning, vehicle setup, multi-stream video, ADS-B and swarm control. Windows, macOS and Linux. (1 week ago)
+- [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) - Open-source ground control station for ArduPilot and PX4, a modern alternative to Mission Planner and QGroundControl. Built in Rust. HUD, mission planning, vehicle setup, multi-stream video, ADS-B and swarm control. Windows, macOS and Linux. (2 weeks ago)
 - [morluto/rea](https://github.com/morluto/rea) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools (2 months ago)
 - [storytold/filmcraft](https://github.com/storytold/filmcraft) - FilmCraft: An open-source, nonlinear video editor written from scratch in pure Rust (2 months ago)
 - [storytold/photocraft](https://github.com/storytold/photocraft) - PhotoCraft: An open-source photo editor written from scratch in pure Rust (2 months ago)
