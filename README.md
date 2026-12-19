@@ -53,24 +53,24 @@ I build things that connect: private networks, drones and the software small bus
 
 **Recently active in**
 
+- [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) <sub>today</sub>
 - [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) <sub>today</sub>
 - [uavmatrix/uavcast-pro-docs](https://github.com/uavmatrix/uavcast-pro-docs) <sub>today</sub>
-- [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) <sub>1 day ago</sub>
+- [uavmatrix/mavcraft-plugins](https://github.com/uavmatrix/mavcraft-plugins) <sub>today</sub>
 - [sinamics/ztnet](https://github.com/sinamics/ztnet) <sub>1 week ago</sub>
 - [Torqvoice/.github](https://github.com/Torqvoice/.github) <sub>9 months ago</sub>
-- [ArduPilot/ardupilot_wiki](https://github.com/ArduPilot/ardupilot_wiki) <sub>11 months ago</sub>
 
 </td>
 <td valign="top" width="60%">
 
 **Latest pull requests**
 
-- [Gadget groups: free layout, pop-out, card look, resize; Flight controls buttons in row/column/grid](https://github.com/uavmatrix/mavcraft/pull/703) <sub>uavmatrix/mavcraft · today</sub>
-- [fix: gadget Appearance panel stays put and scrolls when the gadget is resized](https://github.com/uavmatrix/mavcraft/pull/702) <sub>uavmatrix/mavcraft · today</sub>
-- [feat: play camera sound from UAVcast direct link drones](https://github.com/uavmatrix/mavcraft/pull/701) <sub>uavmatrix/mavcraft · today</sub>
-- [feat: button size settings for gadget buttons, per gadget and per button](https://github.com/uavmatrix/mavcraft/pull/700) <sub>uavmatrix/mavcraft · today</sub>
-- [feat: group gadgets together on the Fly view](https://github.com/uavmatrix/mavcraft/pull/699) <sub>uavmatrix/mavcraft · today</sub>
-- [feat: allow several Flight controls rows, each with its own title](https://github.com/uavmatrix/mavcraft/pull/698) <sub>uavmatrix/mavcraft · today</sub>
+- [Plugins: WASM device drivers](https://github.com/uavmatrix/mavcraft/pull/729) <sub>uavmatrix/mavcraft · today</sub>
+- [Plugins: theme style sheets, replaced views and the protected safety layer](https://github.com/uavmatrix/mavcraft/pull/728) <sub>uavmatrix/mavcraft · today</sub>
+- [Plugins: parameter and mission proposals, Plugins page polish](https://github.com/uavmatrix/mavcraft/pull/727) <sub>uavmatrix/mavcraft · today</sub>
+- [feat: plugin commands in Ctrl&#43;K, map and vehicle menus, and service pages](https://github.com/uavmatrix/mavcraft/pull/726) <sub>uavmatrix/mavcraft · today</sub>
+- [feat: plugin packs apply themes, HUD layouts, map layers, checklists and Lua scripts](https://github.com/uavmatrix/mavcraft/pull/725) <sub>uavmatrix/mavcraft · today</sub>
+- [MavCraft agent control: Plane, QuadPlane and Rover proven on 4.7, PX4 on 1.18](https://github.com/uavmatrix/uavcast-pro-docs/pull/49) <sub>uavmatrix/uavcast-pro-docs · today</sub>
 
 </td>
 </tr>
@@ -100,7 +100,7 @@ I build things that connect: private networks, drones and the software small bus
 
 #### ⭐ Recently starred
 
-- [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) <sub>1 week ago</sub>
+- [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) <sub>2 weeks ago</sub>
 - [morluto/rea](https://github.com/morluto/rea) <sub>2 months ago</sub>
 - [storytold/filmcraft](https://github.com/storytold/filmcraft) <sub>2 months ago</sub>
 - [storytold/photocraft](https://github.com/storytold/photocraft) <sub>2 months ago</sub>
