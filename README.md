@@ -78,14 +78,15 @@ I build things that connect: private networks, drones and the software small bus
 </tr>
 </table>
 
+
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://githubreadme.egeland.io/?username=sinamics&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=161b22&title_color=22d3ee&icon_color=a78bfa&text_color=c9d1d9&border_radius=14&cache_seconds=86400">
-    <img height="170" alt="GitHub stats" src="https://githubreadme.egeland.io/?username=sinamics&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=f6f8fa&title_color=0891b2&icon_color=7c3aed&text_color=1f2328&border_radius=14&cache_seconds=86400">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stats/stats-dark.svg">
+    <img height="170" alt="GitHub stats" src="assets/stats/stats-light.svg">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://githubreadme.egeland.io/top-langs/?username=sinamics&layout=compact&langs_count=8&hide_border=true&bg_color=161b22&title_color=22d3ee&text_color=c9d1d9&border_radius=14&cache_seconds=86400">
-    <img height="170" alt="Top languages" src="https://githubreadme.egeland.io/top-langs/?username=sinamics&layout=compact&langs_count=8&hide_border=true&bg_color=f6f8fa&title_color=0891b2&text_color=1f2328&border_radius=14&cache_seconds=86400">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stats/langs-dark.svg">
+    <img height="170" alt="Top languages" src="assets/stats/langs-light.svg">
   </picture>
 </p>
 
