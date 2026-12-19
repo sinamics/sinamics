@@ -20,7 +20,9 @@
 
 I build things that connect: private networks, drones and the software small businesses run on. Most of my work is open source and self-hostable.
 
-- 🛩️ **Right now:** building [MavCraft](https://github.com/uavmatrix/mavcraft), a Rust ground control station for ArduPilot and PX4
+- 🛠️ **Right now I'm building:**
+  - [TorqVoice](https://github.com/Torqvoice/torqvoice), self-hosted workshop management for automotive service businesses
+  - [MavCraft](https://github.com/uavmatrix/mavcraft), a Rust ground control station for ArduPilot and PX4
 - 🌐 **Maintaining:** [ZTNET](https://github.com/sinamics/ztnet), the ZeroTier web UI for private controllers
 - 💬 **Ask me about:** web dev, networking, automation, drones
 - ⚡ **Fun fact:** I automate everything, including this profile
@@ -36,8 +38,8 @@ I build things that connect: private networks, drones and the software small bus
 
 <p align="center">
   <a href="https://github.com/uavmatrix/mavcraft"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/mavcraft-dark.svg"><img alt="MavCraft" src="assets/cards/mavcraft-light.svg" width="49%"></picture></a>
-  <a href="https://github.com/sinamics/ztnet"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/ztnet-dark.svg"><img alt="ZTNET" src="assets/cards/ztnet-light.svg" width="49%"></picture></a>
   <a href="https://github.com/Torqvoice/torqvoice"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/torqvoice-dark.svg"><img alt="TorqVoice" src="assets/cards/torqvoice-light.svg" width="49%"></picture></a>
+  <a href="https://github.com/sinamics/ztnet"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/ztnet-dark.svg"><img alt="ZTNET" src="assets/cards/ztnet-light.svg" width="49%"></picture></a>
   <a href="https://uavmatrix.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/uavmatrix-dark.svg"><img alt="UAVmatrix" src="assets/cards/uavmatrix-light.svg" width="49%"></picture></a>
   <a href="https://snagkit.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/snagkit-dark.svg"><img alt="SnagKit" src="assets/cards/snagkit-light.svg" width="49%"></picture></a>
   <a href="https://futurepostman.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/futurepostman-dark.svg"><img alt="FuturePostman" src="assets/cards/futurepostman-light.svg" width="49%"></picture></a>
