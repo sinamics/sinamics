@@ -55,10 +55,10 @@ I build things that connect: private networks, drones and the software small bus
 
 **Recently active in**
 
-- [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) <sub>today</sub>
-- [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) <sub>today</sub>
-- [uavmatrix/uavcast-pro-docs](https://github.com/uavmatrix/uavcast-pro-docs) <sub>today</sub>
-- [uavmatrix/mavcraft-plugins](https://github.com/uavmatrix/mavcraft-plugins) <sub>today</sub>
+- [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) <sub>1 day ago</sub>
+- [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) <sub>1 day ago</sub>
+- [uavmatrix/uavcast-pro-docs](https://github.com/uavmatrix/uavcast-pro-docs) <sub>1 day ago</sub>
+- [uavmatrix/mavcraft-plugins](https://github.com/uavmatrix/mavcraft-plugins) <sub>1 day ago</sub>
 - [sinamics/ztnet](https://github.com/sinamics/ztnet) <sub>1 week ago</sub>
 - [Torqvoice/.github](https://github.com/Torqvoice/.github) <sub>9 months ago</sub>
 
@@ -67,12 +67,12 @@ I build things that connect: private networks, drones and the software small bus
 
 **Latest pull requests**
 
-- [Plugins: flight commands through the command gate](https://github.com/uavmatrix/mavcraft/pull/730) <sub>uavmatrix/mavcraft · today</sub>
-- [Plugins: WASM device drivers](https://github.com/uavmatrix/mavcraft/pull/729) <sub>uavmatrix/mavcraft · today</sub>
-- [Plugins: theme style sheets, replaced views and the protected safety layer](https://github.com/uavmatrix/mavcraft/pull/728) <sub>uavmatrix/mavcraft · today</sub>
-- [Plugins: parameter and mission proposals, Plugins page polish](https://github.com/uavmatrix/mavcraft/pull/727) <sub>uavmatrix/mavcraft · today</sub>
-- [feat: plugin commands in Ctrl&#43;K, map and vehicle menus, and service pages](https://github.com/uavmatrix/mavcraft/pull/726) <sub>uavmatrix/mavcraft · today</sub>
-- [feat: plugin packs apply themes, HUD layouts, map layers, checklists and Lua scripts](https://github.com/uavmatrix/mavcraft/pull/725) <sub>uavmatrix/mavcraft · today</sub>
+- [MavCraft plugin docs: every plugin kind, and the Agent MCP as a registry plugin](https://github.com/uavmatrix/uavcast-pro-docs/pull/50) <sub>uavmatrix/uavcast-pro-docs · 1 day ago</sub>
+- [Examples for every plugin kind, registry checks for drivers/flying/full access, and the Agent MCP](https://github.com/uavmatrix/mavcraft-plugins/pull/4) <sub>uavmatrix/mavcraft-plugins · 1 day ago</sub>
+- [Plugins: the Agent MCP moves out to the plugin registry](https://github.com/uavmatrix/mavcraft/pull/732) <sub>uavmatrix/mavcraft · 1 day ago</sub>
+- [Plugins: full-access helper programs](https://github.com/uavmatrix/mavcraft/pull/731) <sub>uavmatrix/mavcraft · 1 day ago</sub>
+- [Plugins: flight commands through the command gate](https://github.com/uavmatrix/mavcraft/pull/730) <sub>uavmatrix/mavcraft · 1 day ago</sub>
+- [Plugins: WASM device drivers](https://github.com/uavmatrix/mavcraft/pull/729) <sub>uavmatrix/mavcraft · 1 day ago</sub>
 
 </td>
 </tr>
