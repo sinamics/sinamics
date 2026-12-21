@@ -57,8 +57,8 @@ I build things that connect: private networks, drones and the software small bus
 
 - [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) <sub>1 day ago</sub>
 - [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) <sub>1 day ago</sub>
-- [uavmatrix/uavcast-pro-docs](https://github.com/uavmatrix/uavcast-pro-docs) <sub>1 day ago</sub>
 - [uavmatrix/mavcraft-plugins](https://github.com/uavmatrix/mavcraft-plugins) <sub>1 day ago</sub>
+- [uavmatrix/uavcast-pro-docs](https://github.com/uavmatrix/uavcast-pro-docs) <sub>2 days ago</sub>
 - [sinamics/ztnet](https://github.com/sinamics/ztnet) <sub>1 week ago</sub>
 - [Torqvoice/.github](https://github.com/Torqvoice/.github) <sub>9 months ago</sub>
 
@@ -67,12 +67,12 @@ I build things that connect: private networks, drones and the software small bus
 
 **Latest pull requests**
 
-- [MavCraft plugin docs: every plugin kind, and the Agent MCP as a registry plugin](https://github.com/uavmatrix/uavcast-pro-docs/pull/50) <sub>uavmatrix/uavcast-pro-docs · 1 day ago</sub>
-- [Examples for every plugin kind, registry checks for drivers/flying/full access, and the Agent MCP](https://github.com/uavmatrix/mavcraft-plugins/pull/4) <sub>uavmatrix/mavcraft-plugins · 1 day ago</sub>
-- [Plugins: the Agent MCP moves out to the plugin registry](https://github.com/uavmatrix/mavcraft/pull/732) <sub>uavmatrix/mavcraft · 1 day ago</sub>
-- [Plugins: full-access helper programs](https://github.com/uavmatrix/mavcraft/pull/731) <sub>uavmatrix/mavcraft · 1 day ago</sub>
-- [Plugins: flight commands through the command gate](https://github.com/uavmatrix/mavcraft/pull/730) <sub>uavmatrix/mavcraft · 1 day ago</sub>
-- [Plugins: WASM device drivers](https://github.com/uavmatrix/mavcraft/pull/729) <sub>uavmatrix/mavcraft · 1 day ago</sub>
+- [fix: show the mission in popped-out HUD and video windows](https://github.com/uavmatrix/mavcraft/pull/796) <sub>uavmatrix/mavcraft · 1 day ago</sub>
+- [Plan preview: camera starts at -15° instead of straight down](https://github.com/uavmatrix/mavcraft/pull/795) <sub>uavmatrix/mavcraft · 1 day ago</sub>
+- [Show a centred loading card while one drone&#39;s parameters download](https://github.com/uavmatrix/mavcraft/pull/794) <sub>uavmatrix/mavcraft · 1 day ago</sub>
+- [fix(setup): never turn a plane into a VTOL with one click; label QuadPlane lift motor frame](https://github.com/uavmatrix/mavcraft/pull/793) <sub>uavmatrix/mavcraft · 1 day ago</sub>
+- [fix(map): keep the wind chip off the No GPS note under the vehicle](https://github.com/uavmatrix/mavcraft/pull/792) <sub>uavmatrix/mavcraft · 1 day ago</sub>
+- [fix(plugins): one store entry from a newer MavCraft no longer breaks the whole list](https://github.com/uavmatrix/mavcraft/pull/791) <sub>uavmatrix/mavcraft · 1 day ago</sub>
 
 </td>
 </tr>
