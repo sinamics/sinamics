@@ -55,10 +55,10 @@ I build things that connect: private networks, drones and the software small bus
 
 **Recently active in**
 
+- [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) <sub>today</sub>
 - [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) <sub>1 day ago</sub>
-- [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) <sub>1 day ago</sub>
 - [uavmatrix/mavcraft-plugins](https://github.com/uavmatrix/mavcraft-plugins) <sub>1 day ago</sub>
-- [uavmatrix/uavcast-pro-docs](https://github.com/uavmatrix/uavcast-pro-docs) <sub>2 days ago</sub>
+- [uavmatrix/uavcast-pro-docs](https://github.com/uavmatrix/uavcast-pro-docs) <sub>3 days ago</sub>
 - [sinamics/ztnet](https://github.com/sinamics/ztnet) <sub>1 week ago</sub>
 - [Torqvoice/.github](https://github.com/Torqvoice/.github) <sub>9 months ago</sub>
 
@@ -67,12 +67,12 @@ I build things that connect: private networks, drones and the software small bus
 
 **Latest pull requests**
 
-- [fix: show the mission in popped-out HUD and video windows](https://github.com/uavmatrix/mavcraft/pull/796) <sub>uavmatrix/mavcraft · 1 day ago</sub>
-- [Plan preview: camera starts at -15° instead of straight down](https://github.com/uavmatrix/mavcraft/pull/795) <sub>uavmatrix/mavcraft · 1 day ago</sub>
-- [Show a centred loading card while one drone&#39;s parameters download](https://github.com/uavmatrix/mavcraft/pull/794) <sub>uavmatrix/mavcraft · 1 day ago</sub>
-- [fix(setup): never turn a plane into a VTOL with one click; label QuadPlane lift motor frame](https://github.com/uavmatrix/mavcraft/pull/793) <sub>uavmatrix/mavcraft · 1 day ago</sub>
-- [fix(map): keep the wind chip off the No GPS note under the vehicle](https://github.com/uavmatrix/mavcraft/pull/792) <sub>uavmatrix/mavcraft · 1 day ago</sub>
-- [fix(plugins): one store entry from a newer MavCraft no longer breaks the whole list](https://github.com/uavmatrix/mavcraft/pull/791) <sub>uavmatrix/mavcraft · 1 day ago</sub>
+- [feat: play AAC sound from UDP streams and the direct link](https://github.com/uavmatrix/mavcraft/pull/883) <sub>uavmatrix/mavcraft · today</sub>
+- [feat: make hidden Fly views easier to find in the navigation](https://github.com/uavmatrix/mavcraft/pull/882) <sub>uavmatrix/mavcraft · today</sub>
+- [fix: let the vehicle&#39;s camera icon choose where the video opens](https://github.com/uavmatrix/mavcraft/pull/881) <sub>uavmatrix/mavcraft · today</sub>
+- [fix: give the time room in the log list and call the settings Recording](https://github.com/uavmatrix/mavcraft/pull/880) <sub>uavmatrix/mavcraft · 1 day ago</sub>
+- [fix: keep camera passwords and map keys out of the diagnostics file](https://github.com/uavmatrix/mavcraft/pull/879) <sub>uavmatrix/mavcraft · 1 day ago</sub>
+- [fix: check battery, EKF and motors in telemetry logs too](https://github.com/uavmatrix/mavcraft/pull/878) <sub>uavmatrix/mavcraft · 1 day ago</sub>
 
 </td>
 </tr>
