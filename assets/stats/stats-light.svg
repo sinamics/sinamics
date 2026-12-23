@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Bernt Christian Egeland's GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 1341, Total Commits  : 1341, Total PRs: 3087, Total Issues: 45, Contributed to (last year): 13</desc>
+        <desc id="descId">Total Stars Earned: 1342, Total Commits  : 1342, Total PRs: 3108, Total Issues: 45, Contributed to (last year): 13</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 11.847420533132706;
+        stroke-dashoffset: 11.845255934335443;
       }
     }
   

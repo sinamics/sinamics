@@ -55,10 +55,10 @@ I build things that connect: private networks, drones and the software small bus
 
 **Recently active in**
 
-- [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) <sub>today</sub>
 - [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) <sub>1 day ago</sub>
-- [uavmatrix/mavcraft-plugins](https://github.com/uavmatrix/mavcraft-plugins) <sub>1 day ago</sub>
-- [uavmatrix/uavcast-pro-docs](https://github.com/uavmatrix/uavcast-pro-docs) <sub>3 days ago</sub>
+- [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) <sub>1 day ago</sub>
+- [uavmatrix/uavcast-pro-docs](https://github.com/uavmatrix/uavcast-pro-docs) <sub>1 day ago</sub>
+- [uavmatrix/mavcraft-plugins](https://github.com/uavmatrix/mavcraft-plugins) <sub>2 days ago</sub>
 - [sinamics/ztnet](https://github.com/sinamics/ztnet) <sub>1 week ago</sub>
 - [Torqvoice/.github](https://github.com/Torqvoice/.github) <sub>9 months ago</sub>
 
@@ -67,12 +67,12 @@ I build things that connect: private networks, drones and the software small bus
 
 **Latest pull requests**
 
-- [feat: play AAC sound from UDP streams and the direct link](https://github.com/uavmatrix/mavcraft/pull/883) <sub>uavmatrix/mavcraft · today</sub>
-- [feat: make hidden Fly views easier to find in the navigation](https://github.com/uavmatrix/mavcraft/pull/882) <sub>uavmatrix/mavcraft · today</sub>
-- [fix: let the vehicle&#39;s camera icon choose where the video opens](https://github.com/uavmatrix/mavcraft/pull/881) <sub>uavmatrix/mavcraft · today</sub>
-- [fix: give the time room in the log list and call the settings Recording](https://github.com/uavmatrix/mavcraft/pull/880) <sub>uavmatrix/mavcraft · 1 day ago</sub>
-- [fix: keep camera passwords and map keys out of the diagnostics file](https://github.com/uavmatrix/mavcraft/pull/879) <sub>uavmatrix/mavcraft · 1 day ago</sub>
-- [fix: check battery, EKF and motors in telemetry logs too](https://github.com/uavmatrix/mavcraft/pull/878) <sub>uavmatrix/mavcraft · 1 day ago</sub>
+- [feat: add a Read more link to every settings section](https://github.com/uavmatrix/mavcraft/pull/889) <sub>uavmatrix/mavcraft · 1 day ago</sub>
+- [MavCraft: picture guides for every settings section, in all languages](https://github.com/uavmatrix/uavcast-pro-docs/pull/53) <sub>uavmatrix/uavcast-pro-docs · 1 day ago</sub>
+- [fix: count late packets, read PX4 EKF status and the fence circle around home](https://github.com/uavmatrix/mavcraft/pull/888) <sub>uavmatrix/mavcraft · 1 day ago</sub>
+- [fix: find short board voltage dips and check the servo rail in Log review](https://github.com/uavmatrix/mavcraft/pull/887) <sub>uavmatrix/mavcraft · 1 day ago</sub>
+- [Changelog: v6.6.5 (AAC sound)](https://github.com/uavmatrix/uavcast-pro-docs/pull/52) <sub>uavmatrix/uavcast-pro-docs · 1 day ago</sub>
+- [feat: show saved fleets on the start screen](https://github.com/uavmatrix/mavcraft/pull/886) <sub>uavmatrix/mavcraft · 1 day ago</sub>
 
 </td>
 </tr>
