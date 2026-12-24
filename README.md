@@ -55,11 +55,11 @@ I build things that connect: private networks, drones and the software small bus
 
 **Recently active in**
 
-- [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) <sub>1 day ago</sub>
 - [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) <sub>1 day ago</sub>
-- [uavmatrix/uavcast-pro-docs](https://github.com/uavmatrix/uavcast-pro-docs) <sub>1 day ago</sub>
-- [uavmatrix/mavcraft-plugins](https://github.com/uavmatrix/mavcraft-plugins) <sub>2 days ago</sub>
-- [sinamics/ztnet](https://github.com/sinamics/ztnet) <sub>1 week ago</sub>
+- [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) <sub>1 day ago</sub>
+- [uavmatrix/uavcast-pro-docs](https://github.com/uavmatrix/uavcast-pro-docs) <sub>2 days ago</sub>
+- [uavmatrix/mavcraft-plugins](https://github.com/uavmatrix/mavcraft-plugins) <sub>3 days ago</sub>
+- [sinamics/ztnet](https://github.com/sinamics/ztnet) <sub>2 weeks ago</sub>
 - [Torqvoice/.github](https://github.com/Torqvoice/.github) <sub>9 months ago</sub>
 
 </td>
@@ -67,12 +67,12 @@ I build things that connect: private networks, drones and the software small bus
 
 **Latest pull requests**
 
-- [feat: add a Read more link to every settings section](https://github.com/uavmatrix/mavcraft/pull/889) <sub>uavmatrix/mavcraft · 1 day ago</sub>
-- [MavCraft: picture guides for every settings section, in all languages](https://github.com/uavmatrix/uavcast-pro-docs/pull/53) <sub>uavmatrix/uavcast-pro-docs · 1 day ago</sub>
-- [fix: count late packets, read PX4 EKF status and the fence circle around home](https://github.com/uavmatrix/mavcraft/pull/888) <sub>uavmatrix/mavcraft · 1 day ago</sub>
-- [fix: find short board voltage dips and check the servo rail in Log review](https://github.com/uavmatrix/mavcraft/pull/887) <sub>uavmatrix/mavcraft · 1 day ago</sub>
-- [Changelog: v6.6.5 (AAC sound)](https://github.com/uavmatrix/uavcast-pro-docs/pull/52) <sub>uavmatrix/uavcast-pro-docs · 1 day ago</sub>
-- [feat: show saved fleets on the start screen](https://github.com/uavmatrix/mavcraft/pull/886) <sub>uavmatrix/mavcraft · 1 day ago</sub>
+- [ci: build the Mac installer on an Intel Mac and wait for a free one](https://github.com/uavmatrix/mavcraft/pull/1001) <sub>uavmatrix/mavcraft · 1 day ago</sub>
+- [feat: show which parameters you changed yourself](https://github.com/uavmatrix/mavcraft/pull/1000) <sub>uavmatrix/mavcraft · 1 day ago</sub>
+- [feat: remove a connection everywhere and show a plugged-in USB flight controller](https://github.com/uavmatrix/mavcraft/pull/999) <sub>uavmatrix/mavcraft · 1 day ago</sub>
+- [test: allow for a turn when heading and yaw are compared](https://github.com/uavmatrix/mavcraft/pull/998) <sub>uavmatrix/mavcraft · 1 day ago</sub>
+- [fix: find a board plugged in for new firmware after its cable was out](https://github.com/uavmatrix/mavcraft/pull/997) <sub>uavmatrix/mavcraft · 1 day ago</sub>
+- [feat(3d): sun shading, haze and sharper ground in the 3D view](https://github.com/uavmatrix/mavcraft/pull/996) <sub>uavmatrix/mavcraft · 1 day ago</sub>
 
 </td>
 </tr>
