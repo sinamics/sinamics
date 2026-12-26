@@ -55,11 +55,11 @@ I build things that connect: private networks, drones and the software small bus
 
 **Recently active in**
 
-- [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) <sub>today</sub>
-- [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) <sub>today</sub>
-- [uavmatrix/mavcraft-plugins](https://github.com/uavmatrix/mavcraft-plugins) <sub>1 day ago</sub>
-- [uavmatrix/uavcast-pro-docs](https://github.com/uavmatrix/uavcast-pro-docs) <sub>3 days ago</sub>
-- [sinamics/ztnet](https://github.com/sinamics/ztnet) <sub>2 weeks ago</sub>
+- [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) <sub>1 day ago</sub>
+- [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) <sub>1 day ago</sub>
+- [sinamics/ztnet](https://github.com/sinamics/ztnet) <sub>1 day ago</sub>
+- [uavmatrix/uavcast-pro-docs](https://github.com/uavmatrix/uavcast-pro-docs) <sub>1 day ago</sub>
+- [uavmatrix/mavcraft-plugins](https://github.com/uavmatrix/mavcraft-plugins) <sub>2 days ago</sub>
 - [Torqvoice/.github](https://github.com/Torqvoice/.github) <sub>9 months ago</sub>
 
 </td>
@@ -67,12 +67,12 @@ I build things that connect: private networks, drones and the software small bus
 
 **Latest pull requests**
 
-- [Fetch supplier links and webhooks through one shared client](https://github.com/Torqvoice/torqvoice/pull/760) <sub>Torqvoice/torqvoice · 1 day ago</sub>
-- [Limit sign-in attempts per account as well as per address](https://github.com/Torqvoice/torqvoice/pull/759) <sub>Torqvoice/torqvoice · 1 day ago</sub>
-- [feat: the Android app comes from Google Play only](https://github.com/uavmatrix/mavcraft/pull/1122) <sub>uavmatrix/mavcraft · 1 day ago</sub>
-- [fix: Google Play offers the app on devices without a rear camera](https://github.com/uavmatrix/mavcraft/pull/1121) <sub>uavmatrix/mavcraft · 1 day ago</sub>
-- [fix: keep the page open when Android&#39;s font or display size changes](https://github.com/uavmatrix/mavcraft/pull/1120) <sub>uavmatrix/mavcraft · 1 day ago</sub>
-- [feat: Add a drone and the logo on the start page of phones and tablets](https://github.com/uavmatrix/mavcraft/pull/1119) <sub>uavmatrix/mavcraft · 1 day ago</sub>
+- [Keep the organization owner&#39;s role as ADMIN](https://github.com/sinamics/ztnet/pull/1139) <sub>sinamics/ztnet · 1 day ago</sub>
+- [Fix adding a member by hand](https://github.com/sinamics/ztnet/pull/1135) <sub>sinamics/ztnet · 1 day ago</sub>
+- [Explain why an OAuth login is not connected to an existing user](https://github.com/sinamics/ztnet/pull/1134) <sub>sinamics/ztnet · 1 day ago</sub>
+- [Fix the required password change page and REST status codes](https://github.com/sinamics/ztnet/pull/1133) <sub>sinamics/ztnet · 1 day ago</sub>
+- [Small fixes to password changes and device updates](https://github.com/sinamics/ztnet/pull/1132) <sub>sinamics/ztnet · 1 day ago</sub>
+- [fix: don&#39;t count messages MavCraft can&#39;t read as lost packets](https://github.com/uavmatrix/mavcraft/pull/1132) <sub>uavmatrix/mavcraft · 1 day ago</sub>
 
 </td>
 </tr>
@@ -103,7 +103,7 @@ I build things that connect: private networks, drones and the software small bus
 
 #### ⭐ Recently starred
 
-- [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) <sub>2 weeks ago</sub>
+- [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) <sub>3 weeks ago</sub>
 - [morluto/rea](https://github.com/morluto/rea) <sub>2 months ago</sub>
 - [storytold/filmcraft](https://github.com/storytold/filmcraft) <sub>2 months ago</sub>
 - [storytold/photocraft](https://github.com/storytold/photocraft) <sub>2 months ago</sub>
