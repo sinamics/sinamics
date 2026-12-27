@@ -58,8 +58,8 @@ I build things that connect: private networks, drones and the software small bus
 - [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) <sub>1 day ago</sub>
 - [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) <sub>1 day ago</sub>
 - [sinamics/ztnet](https://github.com/sinamics/ztnet) <sub>1 day ago</sub>
-- [uavmatrix/uavcast-pro-docs](https://github.com/uavmatrix/uavcast-pro-docs) <sub>1 day ago</sub>
-- [uavmatrix/mavcraft-plugins](https://github.com/uavmatrix/mavcraft-plugins) <sub>2 days ago</sub>
+- [uavmatrix/uavcast-pro-docs](https://github.com/uavmatrix/uavcast-pro-docs) <sub>2 days ago</sub>
+- [uavmatrix/mavcraft-plugins](https://github.com/uavmatrix/mavcraft-plugins) <sub>3 days ago</sub>
 - [Torqvoice/.github](https://github.com/Torqvoice/.github) <sub>9 months ago</sub>
 
 </td>
@@ -67,12 +67,12 @@ I build things that connect: private networks, drones and the software small bus
 
 **Latest pull requests**
 
-- [Keep the organization owner&#39;s role as ADMIN](https://github.com/sinamics/ztnet/pull/1139) <sub>sinamics/ztnet · 1 day ago</sub>
-- [Fix adding a member by hand](https://github.com/sinamics/ztnet/pull/1135) <sub>sinamics/ztnet · 1 day ago</sub>
-- [Explain why an OAuth login is not connected to an existing user](https://github.com/sinamics/ztnet/pull/1134) <sub>sinamics/ztnet · 1 day ago</sub>
-- [Fix the required password change page and REST status codes](https://github.com/sinamics/ztnet/pull/1133) <sub>sinamics/ztnet · 1 day ago</sub>
-- [Small fixes to password changes and device updates](https://github.com/sinamics/ztnet/pull/1132) <sub>sinamics/ztnet · 1 day ago</sub>
-- [fix: don&#39;t count messages MavCraft can&#39;t read as lost packets](https://github.com/uavmatrix/mavcraft/pull/1132) <sub>uavmatrix/mavcraft · 1 day ago</sub>
+- [Rename &#34;Pair Device&#34; to &#34;Connect a drone&#34; in the docs](https://github.com/uavmatrix/uavcast-pro-docs/pull/61) <sub>uavmatrix/uavcast-pro-docs · 1 day ago</sub>
+- [feat: open MavCraft from a uavcast-link: deep link](https://github.com/uavmatrix/mavcraft/pull/1135) <sub>uavmatrix/mavcraft · 1 day ago</sub>
+- [Add purchase tax to the cost of inventory parts](https://github.com/Torqvoice/torqvoice/pull/766) <sub>Torqvoice/torqvoice · 1 day ago</sub>
+- [feat: colour ADS-B trails by altitude like Flightradar24](https://github.com/uavmatrix/mavcraft/pull/1134) <sub>uavmatrix/mavcraft · 1 day ago</sub>
+- [Print the clocked time report from its own PDF button](https://github.com/Torqvoice/torqvoice/pull/765) <sub>Torqvoice/torqvoice · 1 day ago</sub>
+- [feat: show a picture of every gadget in the &#43; Gadget menu](https://github.com/uavmatrix/mavcraft/pull/1133) <sub>uavmatrix/mavcraft · 1 day ago</sub>
 
 </td>
 </tr>
