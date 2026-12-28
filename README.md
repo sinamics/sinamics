@@ -55,11 +55,11 @@ I build things that connect: private networks, drones and the software small bus
 
 **Recently active in**
 
-- [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) <sub>1 day ago</sub>
-- [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) <sub>1 day ago</sub>
+- [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) <sub>today</sub>
 - [sinamics/ztnet](https://github.com/sinamics/ztnet) <sub>1 day ago</sub>
-- [uavmatrix/uavcast-pro-docs](https://github.com/uavmatrix/uavcast-pro-docs) <sub>2 days ago</sub>
-- [uavmatrix/mavcraft-plugins](https://github.com/uavmatrix/mavcraft-plugins) <sub>3 days ago</sub>
+- [uavmatrix/uavcast-pro-docs](https://github.com/uavmatrix/uavcast-pro-docs) <sub>1 day ago</sub>
+- [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) <sub>2 days ago</sub>
+- [uavmatrix/mavcraft-plugins](https://github.com/uavmatrix/mavcraft-plugins) <sub>4 days ago</sub>
 - [Torqvoice/.github](https://github.com/Torqvoice/.github) <sub>9 months ago</sub>
 
 </td>
@@ -67,12 +67,12 @@ I build things that connect: private networks, drones and the software small bus
 
 **Latest pull requests**
 
-- [Rename &#34;Pair Device&#34; to &#34;Connect a drone&#34; in the docs](https://github.com/uavmatrix/uavcast-pro-docs/pull/61) <sub>uavmatrix/uavcast-pro-docs · 1 day ago</sub>
-- [feat: open MavCraft from a uavcast-link: deep link](https://github.com/uavmatrix/mavcraft/pull/1135) <sub>uavmatrix/mavcraft · 1 day ago</sub>
-- [Add purchase tax to the cost of inventory parts](https://github.com/Torqvoice/torqvoice/pull/766) <sub>Torqvoice/torqvoice · 1 day ago</sub>
-- [feat: colour ADS-B trails by altitude like Flightradar24](https://github.com/uavmatrix/mavcraft/pull/1134) <sub>uavmatrix/mavcraft · 1 day ago</sub>
-- [Print the clocked time report from its own PDF button](https://github.com/Torqvoice/torqvoice/pull/765) <sub>Torqvoice/torqvoice · 1 day ago</sub>
-- [feat: show a picture of every gadget in the &#43; Gadget menu](https://github.com/uavmatrix/mavcraft/pull/1133) <sub>uavmatrix/mavcraft · 1 day ago</sub>
+- [feat: list every MavCraft language on the App Store](https://github.com/uavmatrix/mavcraft/pull/1137) <sub>uavmatrix/mavcraft · 1 day ago</sub>
+- [Space out member deauthorizations on the local controller](https://github.com/sinamics/ztnet/pull/1169) <sub>sinamics/ztnet · 1 day ago</sub>
+- [docs: rewrite Fleet Manager ground-station &amp; VPN docs for the retired VPN](https://github.com/uavmatrix/uavcast-pro-docs/pull/63) <sub>uavmatrix/uavcast-pro-docs · 1 day ago</sub>
+- [Keep the registration code out of the invitation link](https://github.com/sinamics/ztnet/pull/1163) <sub>sinamics/ztnet · 1 day ago</sub>
+- [Limit two-factor disable code attempts per account](https://github.com/sinamics/ztnet/pull/1162) <sub>sinamics/ztnet · 1 day ago</sub>
+- [Limit how many network invitation e-mails one user can send](https://github.com/sinamics/ztnet/pull/1161) <sub>sinamics/ztnet · 1 day ago</sub>
 
 </td>
 </tr>
@@ -109,7 +109,7 @@ I build things that connect: private networks, drones and the software small bus
 - [storytold/photocraft](https://github.com/storytold/photocraft) <sub>2 months ago</sub>
 - [storytold/artcraft](https://github.com/storytold/artcraft) <sub>2 months ago</sub>
 - [n0-computer/iroh](https://github.com/n0-computer/iroh) <sub>2 months ago</sub>
-- [sinamics/ztnet](https://github.com/sinamics/ztnet) <sub>7 months ago</sub>
+- [sinamics/ztnet](https://github.com/sinamics/ztnet) <sub>8 months ago</sub>
 - [traefik/traefik](https://github.com/traefik/traefik) <sub>10 months ago</sub>
 
 #### 👯 Newest followers
