@@ -55,11 +55,11 @@ I build things that connect: private networks, drones and the software small bus
 
 **Recently active in**
 
-- [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) <sub>today</sub>
+- [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) <sub>1 day ago</sub>
+- [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) <sub>1 day ago</sub>
 - [sinamics/ztnet](https://github.com/sinamics/ztnet) <sub>1 day ago</sub>
 - [uavmatrix/uavcast-pro-docs](https://github.com/uavmatrix/uavcast-pro-docs) <sub>1 day ago</sub>
-- [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) <sub>2 days ago</sub>
-- [uavmatrix/mavcraft-plugins](https://github.com/uavmatrix/mavcraft-plugins) <sub>4 days ago</sub>
+- [uavmatrix/mavcraft-plugins](https://github.com/uavmatrix/mavcraft-plugins) <sub>1 day ago</sub>
 - [Torqvoice/.github](https://github.com/Torqvoice/.github) <sub>9 months ago</sub>
 
 </td>
@@ -67,12 +67,12 @@ I build things that connect: private networks, drones and the software small bus
 
 **Latest pull requests**
 
-- [feat: list every MavCraft language on the App Store](https://github.com/uavmatrix/mavcraft/pull/1137) <sub>uavmatrix/mavcraft · 1 day ago</sub>
-- [Space out member deauthorizations on the local controller](https://github.com/sinamics/ztnet/pull/1169) <sub>sinamics/ztnet · 1 day ago</sub>
-- [docs: rewrite Fleet Manager ground-station &amp; VPN docs for the retired VPN](https://github.com/uavmatrix/uavcast-pro-docs/pull/63) <sub>uavmatrix/uavcast-pro-docs · 1 day ago</sub>
-- [Keep the registration code out of the invitation link](https://github.com/sinamics/ztnet/pull/1163) <sub>sinamics/ztnet · 1 day ago</sub>
-- [Limit two-factor disable code attempts per account](https://github.com/sinamics/ztnet/pull/1162) <sub>sinamics/ztnet · 1 day ago</sub>
-- [Limit how many network invitation e-mails one user can send](https://github.com/sinamics/ztnet/pull/1161) <sub>sinamics/ztnet · 1 day ago</sub>
+- [Keep the database when an old psql cannot restore a backup](https://github.com/sinamics/ztnet/pull/1191) <sub>sinamics/ztnet · 1 day ago</sub>
+- [Keep the status and buttons of the device table inside their columns](https://github.com/sinamics/ztnet/pull/1190) <sub>sinamics/ztnet · 1 day ago</sub>
+- [examples: orbit-here says when a drone can&#39;t orbit](https://github.com/uavmatrix/mavcraft-plugins/pull/19) <sub>uavmatrix/mavcraft-plugins · 1 day ago</sub>
+- [docs(mavcraft): Orbit here is not on ArduPilot copters since 0.2.39](https://github.com/uavmatrix/uavcast-pro-docs/pull/64) <sub>uavmatrix/uavcast-pro-docs · 1 day ago</sub>
+- [fix: don&#39;t offer Orbit here on ArduPilot copters](https://github.com/uavmatrix/mavcraft/pull/1191) <sub>uavmatrix/mavcraft · 1 day ago</sub>
+- [Member deauthorization queue maintenance](https://github.com/sinamics/ztnet/pull/1186) <sub>sinamics/ztnet · 1 day ago</sub>
 
 </td>
 </tr>
@@ -114,11 +114,11 @@ I build things that connect: private networks, drones and the software small bus
 
 #### 👯 Newest followers
 
+- [arkabotics](https://github.com/arkabotics)
 - [PhysShell](https://github.com/PhysShell)
 - [mpsive](https://github.com/mpsive)
 - [aosan](https://github.com/aosan)
 - [Dvurechensky](https://github.com/Dvurechensky)
-- [dkapt](https://github.com/dkapt)
 
 </details>
 
