@@ -55,11 +55,11 @@ I build things that connect: private networks, drones and the software small bus
 
 **Recently active in**
 
-- [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) <sub>1 day ago</sub>
-- [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) <sub>1 day ago</sub>
+- [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) <sub>today</sub>
+- [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) <sub>today</sub>
 - [sinamics/ztnet](https://github.com/sinamics/ztnet) <sub>1 day ago</sub>
-- [uavmatrix/uavcast-pro-docs](https://github.com/uavmatrix/uavcast-pro-docs) <sub>1 day ago</sub>
-- [uavmatrix/mavcraft-plugins](https://github.com/uavmatrix/mavcraft-plugins) <sub>1 day ago</sub>
+- [uavmatrix/uavcast-pro-docs](https://github.com/uavmatrix/uavcast-pro-docs) <sub>2 days ago</sub>
+- [uavmatrix/mavcraft-plugins](https://github.com/uavmatrix/mavcraft-plugins) <sub>2 days ago</sub>
 - [Torqvoice/.github](https://github.com/Torqvoice/.github) <sub>9 months ago</sub>
 
 </td>
@@ -67,12 +67,12 @@ I build things that connect: private networks, drones and the software small bus
 
 **Latest pull requests**
 
-- [Keep the database when an old psql cannot restore a backup](https://github.com/sinamics/ztnet/pull/1191) <sub>sinamics/ztnet · 1 day ago</sub>
-- [Keep the status and buttons of the device table inside their columns](https://github.com/sinamics/ztnet/pull/1190) <sub>sinamics/ztnet · 1 day ago</sub>
-- [examples: orbit-here says when a drone can&#39;t orbit](https://github.com/uavmatrix/mavcraft-plugins/pull/19) <sub>uavmatrix/mavcraft-plugins · 1 day ago</sub>
-- [docs(mavcraft): Orbit here is not on ArduPilot copters since 0.2.39](https://github.com/uavmatrix/uavcast-pro-docs/pull/64) <sub>uavmatrix/uavcast-pro-docs · 1 day ago</sub>
-- [fix: don&#39;t offer Orbit here on ArduPilot copters](https://github.com/uavmatrix/mavcraft/pull/1191) <sub>uavmatrix/mavcraft · 1 day ago</sub>
-- [Member deauthorization queue maintenance](https://github.com/sinamics/ztnet/pull/1186) <sub>sinamics/ztnet · 1 day ago</sub>
+- [test: wait past the double-tap guard in the app click-through test](https://github.com/uavmatrix/mavcraft/pull/1216) <sub>uavmatrix/mavcraft · today</sub>
+- [Let an invoice follow its job until it is paid or locked](https://github.com/Torqvoice/torqvoice/pull/768) <sub>Torqvoice/torqvoice · 1 day ago</sub>
+- [feat: show parameter changes, cut out part of a log and graph formulas in Log review](https://github.com/uavmatrix/mavcraft/pull/1215) <sub>uavmatrix/mavcraft · 1 day ago</sub>
+- [docs(uavcast-pro): network (IP) cameras over RTSP](https://github.com/uavmatrix/uavcast-pro-docs/pull/65) <sub>uavmatrix/uavcast-pro-docs · 1 day ago</sub>
+- [Label only open pull requests](https://github.com/sinamics/ztnet/pull/1198) <sub>sinamics/ztnet · 1 day ago</sub>
+- [Label pull requests again](https://github.com/sinamics/ztnet/pull/1197) <sub>sinamics/ztnet · 1 day ago</sub>
 
 </td>
 </tr>
