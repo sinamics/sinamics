@@ -55,11 +55,11 @@ I build things that connect: private networks, drones and the software small bus
 
 **Recently active in**
 
-- [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) <sub>today</sub>
 - [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) <sub>today</sub>
+- [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) <sub>1 day ago</sub>
 - [sinamics/ztnet](https://github.com/sinamics/ztnet) <sub>1 day ago</sub>
-- [uavmatrix/uavcast-pro-docs](https://github.com/uavmatrix/uavcast-pro-docs) <sub>2 days ago</sub>
-- [uavmatrix/mavcraft-plugins](https://github.com/uavmatrix/mavcraft-plugins) <sub>2 days ago</sub>
+- [uavmatrix/uavcast-pro-docs](https://github.com/uavmatrix/uavcast-pro-docs) <sub>1 day ago</sub>
+- [uavmatrix/mavcraft-plugins](https://github.com/uavmatrix/mavcraft-plugins) <sub>3 days ago</sub>
 - [Torqvoice/.github](https://github.com/Torqvoice/.github) <sub>9 months ago</sub>
 
 </td>
@@ -67,12 +67,12 @@ I build things that connect: private networks, drones and the software small bus
 
 **Latest pull requests**
 
-- [test: wait past the double-tap guard in the app click-through test](https://github.com/uavmatrix/mavcraft/pull/1216) <sub>uavmatrix/mavcraft · today</sub>
-- [Let an invoice follow its job until it is paid or locked](https://github.com/Torqvoice/torqvoice/pull/768) <sub>Torqvoice/torqvoice · 1 day ago</sub>
-- [feat: show parameter changes, cut out part of a log and graph formulas in Log review](https://github.com/uavmatrix/mavcraft/pull/1215) <sub>uavmatrix/mavcraft · 1 day ago</sub>
-- [docs(uavcast-pro): network (IP) cameras over RTSP](https://github.com/uavmatrix/uavcast-pro-docs/pull/65) <sub>uavmatrix/uavcast-pro-docs · 1 day ago</sub>
-- [Label only open pull requests](https://github.com/sinamics/ztnet/pull/1198) <sub>sinamics/ztnet · 1 day ago</sub>
-- [Label pull requests again](https://github.com/sinamics/ztnet/pull/1197) <sub>sinamics/ztnet · 1 day ago</sub>
+- [Give the lint and build check time to finish on a slow runner](https://github.com/Torqvoice/torqvoice/pull/836) <sub>Torqvoice/torqvoice · today</sub>
+- [Let the low stock report test use the real translator](https://github.com/Torqvoice/torqvoice/pull/835) <sub>Torqvoice/torqvoice · today</sub>
+- [Send the scheduled report in the workshop&#39;s language and name its months](https://github.com/Torqvoice/torqvoice/pull/834) <sub>Torqvoice/torqvoice · 1 day ago</sub>
+- [Fit two unit tests to the other fixes merged tonight](https://github.com/Torqvoice/torqvoice/pull/833) <sub>Torqvoice/torqvoice · 1 day ago</sub>
+- [Let the workshop see what the customer sees on a shared invoice](https://github.com/Torqvoice/torqvoice/pull/831) <sub>Torqvoice/torqvoice · 1 day ago</sub>
+- [Show customers where their quote stands, on the link and in the portal](https://github.com/Torqvoice/torqvoice/pull/830) <sub>Torqvoice/torqvoice · 1 day ago</sub>
 
 </td>
 </tr>
@@ -108,7 +108,7 @@ I build things that connect: private networks, drones and the software small bus
 - [storytold/filmcraft](https://github.com/storytold/filmcraft) <sub>2 months ago</sub>
 - [storytold/photocraft](https://github.com/storytold/photocraft) <sub>2 months ago</sub>
 - [storytold/artcraft](https://github.com/storytold/artcraft) <sub>2 months ago</sub>
-- [n0-computer/iroh](https://github.com/n0-computer/iroh) <sub>2 months ago</sub>
+- [n0-computer/iroh](https://github.com/n0-computer/iroh) <sub>3 months ago</sub>
 - [sinamics/ztnet](https://github.com/sinamics/ztnet) <sub>8 months ago</sub>
 - [traefik/traefik](https://github.com/traefik/traefik) <sub>10 months ago</sub>
 
