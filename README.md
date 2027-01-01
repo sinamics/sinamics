@@ -55,11 +55,11 @@ I build things that connect: private networks, drones and the software small bus
 
 **Recently active in**
 
-- [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) <sub>today</sub>
-- [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) <sub>1 day ago</sub>
-- [sinamics/ztnet](https://github.com/sinamics/ztnet) <sub>1 day ago</sub>
-- [uavmatrix/uavcast-pro-docs](https://github.com/uavmatrix/uavcast-pro-docs) <sub>1 day ago</sub>
-- [uavmatrix/mavcraft-plugins](https://github.com/uavmatrix/mavcraft-plugins) <sub>3 days ago</sub>
+- [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) <sub>1 day ago</sub>
+- [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) <sub>2 days ago</sub>
+- [sinamics/ztnet](https://github.com/sinamics/ztnet) <sub>2 days ago</sub>
+- [uavmatrix/uavcast-pro-docs](https://github.com/uavmatrix/uavcast-pro-docs) <sub>2 days ago</sub>
+- [uavmatrix/mavcraft-plugins](https://github.com/uavmatrix/mavcraft-plugins) <sub>4 days ago</sub>
 - [Torqvoice/.github](https://github.com/Torqvoice/.github) <sub>9 months ago</sub>
 
 </td>
@@ -67,12 +67,12 @@ I build things that connect: private networks, drones and the software small bus
 
 **Latest pull requests**
 
-- [Give the lint and build check time to finish on a slow runner](https://github.com/Torqvoice/torqvoice/pull/836) <sub>Torqvoice/torqvoice · today</sub>
-- [Let the low stock report test use the real translator](https://github.com/Torqvoice/torqvoice/pull/835) <sub>Torqvoice/torqvoice · today</sub>
-- [Send the scheduled report in the workshop&#39;s language and name its months](https://github.com/Torqvoice/torqvoice/pull/834) <sub>Torqvoice/torqvoice · 1 day ago</sub>
-- [Fit two unit tests to the other fixes merged tonight](https://github.com/Torqvoice/torqvoice/pull/833) <sub>Torqvoice/torqvoice · 1 day ago</sub>
-- [Let the workshop see what the customer sees on a shared invoice](https://github.com/Torqvoice/torqvoice/pull/831) <sub>Torqvoice/torqvoice · 1 day ago</sub>
-- [Show customers where their quote stands, on the link and in the portal](https://github.com/Torqvoice/torqvoice/pull/830) <sub>Torqvoice/torqvoice · 1 day ago</sub>
+- [Hold a requested booking time until the workshop answers](https://github.com/Torqvoice/torqvoice/pull/844) <sub>Torqvoice/torqvoice · 1 day ago</sub>
+- [Let customers say no to a quote](https://github.com/Torqvoice/torqvoice/pull/843) <sub>Torqvoice/torqvoice · 1 day ago</sub>
+- [Tell customers when the workshop answers them](https://github.com/Torqvoice/torqvoice/pull/842) <sub>Torqvoice/torqvoice · 1 day ago</sub>
+- [Let workshops use their own vehicle categories and a default next test date on inspections](https://github.com/Torqvoice/torqvoice/pull/841) <sub>Torqvoice/torqvoice · 1 day ago</sub>
+- [Add an agreed hourly labor rate to customers](https://github.com/Torqvoice/torqvoice/pull/840) <sub>Torqvoice/torqvoice · 1 day ago</sub>
+- [Give the lint and build check time to finish on a slow runner](https://github.com/Torqvoice/torqvoice/pull/836) <sub>Torqvoice/torqvoice · 1 day ago</sub>
 
 </td>
 </tr>
