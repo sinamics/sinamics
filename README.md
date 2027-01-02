@@ -55,11 +55,11 @@ I build things that connect: private networks, drones and the software small bus
 
 **Recently active in**
 
-- [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) <sub>1 day ago</sub>
-- [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) <sub>2 days ago</sub>
-- [sinamics/ztnet](https://github.com/sinamics/ztnet) <sub>2 days ago</sub>
-- [uavmatrix/uavcast-pro-docs](https://github.com/uavmatrix/uavcast-pro-docs) <sub>2 days ago</sub>
-- [uavmatrix/mavcraft-plugins](https://github.com/uavmatrix/mavcraft-plugins) <sub>4 days ago</sub>
+- [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) <sub>1 day ago</sub>
+- [Torqvoice/torqvoice](https://github.com/Torqvoice/torqvoice) <sub>2 days ago</sub>
+- [sinamics/ztnet](https://github.com/sinamics/ztnet) <sub>3 days ago</sub>
+- [uavmatrix/uavcast-pro-docs](https://github.com/uavmatrix/uavcast-pro-docs) <sub>3 days ago</sub>
+- [uavmatrix/mavcraft-plugins](https://github.com/uavmatrix/mavcraft-plugins) <sub>5 days ago</sub>
 - [Torqvoice/.github](https://github.com/Torqvoice/.github) <sub>9 months ago</sub>
 
 </td>
@@ -67,12 +67,12 @@ I build things that connect: private networks, drones and the software small bus
 
 **Latest pull requests**
 
-- [Hold a requested booking time until the workshop answers](https://github.com/Torqvoice/torqvoice/pull/844) <sub>Torqvoice/torqvoice · 1 day ago</sub>
-- [Let customers say no to a quote](https://github.com/Torqvoice/torqvoice/pull/843) <sub>Torqvoice/torqvoice · 1 day ago</sub>
-- [Tell customers when the workshop answers them](https://github.com/Torqvoice/torqvoice/pull/842) <sub>Torqvoice/torqvoice · 1 day ago</sub>
-- [Let workshops use their own vehicle categories and a default next test date on inspections](https://github.com/Torqvoice/torqvoice/pull/841) <sub>Torqvoice/torqvoice · 1 day ago</sub>
-- [Add an agreed hourly labor rate to customers](https://github.com/Torqvoice/torqvoice/pull/840) <sub>Torqvoice/torqvoice · 1 day ago</sub>
-- [Give the lint and build check time to finish on a slow runner](https://github.com/Torqvoice/torqvoice/pull/836) <sub>Torqvoice/torqvoice · 1 day ago</sub>
+- [Ship Ava&#39;s clips for autopilot messages (English)](https://github.com/uavmatrix/mavcraft/pull/1385) <sub>uavmatrix/mavcraft · 1 day ago</sub>
+- [fix: don&#39;t play video frames that depend on a lost one](https://github.com/uavmatrix/mavcraft/pull/1384) <sub>uavmatrix/mavcraft · 1 day ago</sub>
+- [Hold a requested booking time until the workshop answers](https://github.com/Torqvoice/torqvoice/pull/844) <sub>Torqvoice/torqvoice · 2 days ago</sub>
+- [Let customers say no to a quote](https://github.com/Torqvoice/torqvoice/pull/843) <sub>Torqvoice/torqvoice · 2 days ago</sub>
+- [Tell customers when the workshop answers them](https://github.com/Torqvoice/torqvoice/pull/842) <sub>Torqvoice/torqvoice · 2 days ago</sub>
+- [Let workshops use their own vehicle categories and a default next test date on inspections](https://github.com/Torqvoice/torqvoice/pull/841) <sub>Torqvoice/torqvoice · 2 days ago</sub>
 
 </td>
 </tr>
@@ -103,7 +103,7 @@ I build things that connect: private networks, drones and the software small bus
 
 #### ⭐ Recently starred
 
-- [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) <sub>3 weeks ago</sub>
+- [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) <sub>4 weeks ago</sub>
 - [morluto/rea](https://github.com/morluto/rea) <sub>2 months ago</sub>
 - [storytold/filmcraft](https://github.com/storytold/filmcraft) <sub>2 months ago</sub>
 - [storytold/photocraft](https://github.com/storytold/photocraft) <sub>2 months ago</sub>
